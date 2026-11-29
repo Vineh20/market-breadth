@@ -1,6 +1,6 @@
-# Upcoming Earnings Calendar - Week of November 23 to November 24, 2026
+# Upcoming Earnings Calendar - Week of December 01 to December 03, 2026
 
-**Report Generated**: November 22, 2026
+**Report Generated**: November 29, 2026
 **Data Source**: FMP API (US stocks, Mid-cap and above, >$2B market cap)
 **Coverage Period**: Next 7 days
 **Total Companies**: 2
@@ -12,21 +12,21 @@
 - **Total Companies Reporting**: 2
 - **Mega/Large Cap (>$10B)**: 1
 - **Mid Cap ($2B-$10B)**: 1
-- **Peak Day**: Monday (1 companies)
+- **Peak Day**: Tuesday (1 companies)
 
 ---
 
-## Monday, November 23, 2026
+## Tuesday, December 01, 2026
 
 ### Before Market Open (BMO)
 
-*No earnings announcements*
+| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
+|--------|---------|------------|--------|----------|--------------|
+| NIO | NIO Inc. | $6.8B | Consumer Cyclical | $-0.03 | $4.9B |
 
 ### After Market Close (AMC)
 
-| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
-|--------|---------|------------|--------|----------|--------------|
-| ZM | Zoom Communications, Inc. | $23.7B | Technology | $1.49 | $1.3B |
+*No earnings announcements*
 
 ### Time Not Announced (TAS)
 
@@ -34,17 +34,17 @@
 
 ---
 
-## Tuesday, November 24, 2026
+## Thursday, December 03, 2026
 
 ### Before Market Open (BMO)
 
-| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
-|--------|---------|------------|--------|----------|--------------|
-| BILI | Bilibili Inc. | $4.4B | Communication Serv | $0.27 | $1.2B |
+*No earnings announcements*
 
 ### After Market Close (AMC)
 
-*No earnings announcements*
+| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
+|--------|---------|------------|--------|----------|--------------|
+| DOCU | DocuSign, Inc. | $15.1B | Technology | $1.18 | $889M |
 
 ### Time Not Announced (TAS)
 
@@ -55,15 +55,15 @@
 ## Key Observations
 
 ### Highest Market Cap Companies This Week
-1. Zoom Communications, Inc. (ZM) - $23.7B - Mon AMC
-2. Bilibili Inc. (BILI) - $4.4B - Tue BMO
+1. DocuSign, Inc. (DOCU) - $15.1B - Thu AMC
+2. NIO Inc. (NIO) - $6.8B - Tue BMO
 
 ### Sector Distribution
+- **Consumer Cyclical**: 1 companies
 - **Technology**: 1 companies
-- **Communication Services**: 1 companies
 
 ### Trading Considerations
-- **Peak Day**: Monday with 1 earnings announcements
+- **Peak Day**: Tuesday with 1 earnings announcements
 - **Pre-Market Focus**: BMO announcements before 9:30 AM ET
 - **After-Hours Focus**: AMC announcements after 4:00 PM ET
 
