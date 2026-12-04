@@ -3,7 +3,7 @@
 - **As of:** 2026-12-03
 - **Overall Risk Level:** **SEVERE**
 - **Primary Signal Symbol:** QQQ
-- **Generated At:** 2026-12-03T22:12:49+00:00
+- **Generated At:** 2026-12-04T11:37:28+00:00
 
 ## Index Results
 

@@ -1,6 +1,6 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-03 22:12:48
+**Generated:** 2026-12-04 11:37:27
 **S&P 500:** $7405.98
 **QQQ:** $672.16
 

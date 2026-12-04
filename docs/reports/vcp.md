@@ -1,5 +1,5 @@
 # VCP Screener Report - Minervini Volatility Contraction Pattern
-**Generated:** 2026-12-03 22:12:46
+**Generated:** 2026-12-04 11:37:26
 **Universe:** S&P 500 (503 stocks)
 
 ---
@@ -9,8 +9,8 @@
 | Stage | Count |
 |-------|-------|
 | Universe | 503 |
-| Pre-filter passed | 307 |
-| Trend Template passed | 178 |
+| Pre-filter passed | 306 |
+| Trend Template passed | 177 |
 | VCP candidates | 176 |
 
 **Showing top 20 of 176 candidates** (sorted by composite score)
@@ -28,16 +28,16 @@
 | 5 | NDSN | 63 (Developing VCP) | Early-post-breakout | VCP-adjacent | $338.59 | +0.1% |
 | 6 | URI | 63 (Developing VCP) | Early-post-breakout | VCP-adjacent | $1169.00 | +0.0% |
 | 7 | OKTA | 62 (Developing VCP)★ | Overextended | VCP-adjacent | $232.17 | +1.5% |
-| 8 | RL | 61 (Developing VCP) | Pre-breakout | VCP-adjacent | $404.56 | -3.1% |
-| 9 | BIIB | 60 (Weak VCP) | Overextended | VCP-adjacent | $308.25 | +18.1% |
-| 10 | FDS | 60 (Weak VCP) | Early-post-breakout | VCP-adjacent | $324.19 | +0.4% |
-| 11 | TDY | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $683.78 | -2.0% |
-| 12 | WMB | 59 (Weak VCP) | Breakout | VCP-adjacent | $73.83 | +0.7% |
-| 13 | LH | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $376.57 | -0.6% |
-| 14 | HST | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $25.66 | -1.4% |
-| 15 | GNRC | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $234.77 | +2.6% |
-| 16 | WTW | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $353.24 | +0.8% |
-| 17 | ALLE | 58 (Weak VCP) | Overextended | VCP-adjacent | $192.74 | +16.1% |
+| 8 | ALLE | 62 (Developing VCP)★ | Overextended | VCP-adjacent | $192.74 | +16.1% |
+| 9 | RL | 61 (Developing VCP) | Pre-breakout | VCP-adjacent | $404.56 | -3.1% |
+| 10 | BIIB | 60 (Weak VCP) | Overextended | VCP-adjacent | $308.25 | +18.1% |
+| 11 | FDS | 60 (Weak VCP) | Early-post-breakout | VCP-adjacent | $324.19 | +0.4% |
+| 12 | TDY | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $683.78 | -2.0% |
+| 13 | WMB | 59 (Weak VCP) | Breakout | VCP-adjacent | $73.83 | +0.7% |
+| 14 | LH | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $376.57 | -0.6% |
+| 15 | HST | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $25.66 | -1.4% |
+| 16 | GNRC | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $234.77 | +2.6% |
+| 17 | WTW | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $353.24 | +0.8% |
 | 18 | REGN | 58 (Weak VCP) | Early-post-breakout | VCP-adjacent | $1001.37 | +2.1% |
 | 19 | EOG | 58 (Weak VCP)★ | Damaged | Damaged | $149.75 | -5.5% |
 | 20 | CSX | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $52.68 | -1.2% |
@@ -50,7 +50,7 @@
 
 ### 1. FDX - FedEx
 **Quality:** 70/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $324.91 | **Market Cap:** $75.9B | **Sector:** Industrials
+**Price:** $324.91 | **Market Cap:** $76.1B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -72,7 +72,7 @@
 
 ### 1. HUM - Humana
 **Quality:** 71/100 (Good VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
-**Price:** $431.75 | **Market Cap:** $51.9B | **Sector:** Health Care
+**Price:** $431.75 | **Market Cap:** $51.8B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -92,7 +92,7 @@
 
 ### 2. EMR - Emerson Electric
 **Quality:** 70/100 (Good VCP) | **State:** Early-post-breakout | **Type:** Post-breakout
-**Price:** $169.50 | **Market Cap:** $92.1B | **Sector:** Industrials
+**Price:** $169.50 | **Market Cap:** $93.0B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -112,7 +112,7 @@
 
 ### 3. RVTY - Revvity
 **Quality:** 64/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $155.86 | **Market Cap:** $17.5B | **Sector:** Health Care
+**Price:** $155.86 | **Market Cap:** $17.4B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -132,7 +132,7 @@
 
 ### 4. NDSN - Nordson Corporation
 **Quality:** 63/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $338.59 | **Market Cap:** $18.6B | **Sector:** Industrials
+**Price:** $338.59 | **Market Cap:** $18.9B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -152,7 +152,7 @@
 
 ### 5. URI - United Rentals
 **Quality:** 63/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $1169.00 | **Market Cap:** $69.7B | **Sector:** Industrials
+**Price:** $1169.00 | **Market Cap:** $72.4B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -172,7 +172,7 @@
 
 ### 6. OKTA - Okta, Inc.
 **Quality:** 62/100 (Developing VCP) ★ → Weak VCP | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $232.17 | **Market Cap:** $36.8B | **Sector:** Information Technology
+**Price:** $232.17 | **Market Cap:** $40.6B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -190,9 +190,29 @@
 
 ---
 
-### 7. RL - Ralph Lauren Corporation
+### 7. ALLE - Allegion
+**Quality:** 62/100 (Developing VCP) ★ → Weak VCP | **State:** Overextended | **Type:** VCP-adjacent
+**Price:** $192.74 | **Market Cap:** $16.3B | **Sector:** Industrials
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
+| Contraction Quality | 30/100 | 2 contractions: T1=6.5%, T2=9.2% |
+| Volume Pattern | 60/100 | Dry-up: 0.70 |
+| Pivot Proximity | 35/100 | +16.1% from pivot (EXTENDED - Very high chase risk) |
+| Relative Strength | 90/100 | RS Percentile: 85, Weighted RS: +27.1% |
+
+**Trade Setup:**
+- Original pivot: $166.04 (current price is +16.1% above)
+- TRADE MISSED: Entry at current level requires 22.6% stop distance — not a valid setup.
+- Action: Wait for new base formation and a new pivot point.
+- Guidance: Monitor only - pattern needs more development | WARNING: Stock is +16.1% above pivot - Minervini advises against chasing >5% above pivot
+
+---
+
+### 8. RL - Ralph Lauren Corporation
 **Quality:** 61/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $404.56 | **Market Cap:** $24.2B | **Sector:** Consumer Discretionary
+**Price:** $404.56 | **Market Cap:** $23.9B | **Sector:** Consumer Discretionary
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -210,9 +230,9 @@
 
 ---
 
-### 8. BIIB - Biogen
+### 9. BIIB - Biogen
 **Quality:** 60/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $308.25 | **Market Cap:** $38.4B | **Sector:** Health Care
+**Price:** $308.25 | **Market Cap:** $45.5B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -230,9 +250,9 @@
 
 ---
 
-### 9. FDS - FactSet
+### 10. FDS - FactSet
 **Quality:** 60/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $324.19 | **Market Cap:** $11.6B | **Sector:** Financials
+**Price:** $324.19 | **Market Cap:** $11.4B | **Sector:** Financials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -250,9 +270,9 @@
 
 ---
 
-### 10. TDY - Teledyne Technologies
+### 11. TDY - Teledyne Technologies
 **Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $683.78 | **Market Cap:** $30.8B | **Sector:** Information Technology
+**Price:** $683.78 | **Market Cap:** $31.5B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -270,9 +290,9 @@
 
 ---
 
-### 11. WMB - Williams Companies
+### 12. WMB - Williams Companies
 **Quality:** 59/100 (Weak VCP) | **State:** Breakout | **Type:** VCP-adjacent
-**Price:** $73.83 | **Market Cap:** $183.6B | **Sector:** Energy
+**Price:** $73.83 | **Market Cap:** $187.5B | **Sector:** Energy
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -290,9 +310,9 @@
 
 ---
 
-### 12. LH - Labcorp
+### 13. LH - Labcorp
 **Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $376.57 | **Market Cap:** $30.9B | **Sector:** Health Care
+**Price:** $376.57 | **Market Cap:** $30.6B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -310,9 +330,9 @@
 
 ---
 
-### 13. HST - Host Hotels & Resorts
+### 14. HST - Host Hotels & Resorts
 **Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $25.66 | **Market Cap:** $17.5B | **Sector:** Real Estate
+**Price:** $25.66 | **Market Cap:** $17.6B | **Sector:** Real Estate
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -320,7 +340,7 @@
 | Contraction Quality | 0/100 | 1 contractions: T1=7.6% |
 | Volume Pattern | 40/100 | Dry-up: 0.86 |
 | Pivot Proximity | 90/100 | -1.4% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 80/100 | RS Percentile: 82, Weighted RS: +26.1% |
+| Relative Strength | 80/100 | RS Percentile: 82, Weighted RS: +26.2% |
 
 **Trade Setup:**
 - Pivot: $26.02
@@ -330,9 +350,9 @@
 
 ---
 
-### 14. GNRC - Generac
+### 15. GNRC - Generac
 **Quality:** 58/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $234.77 | **Market Cap:** $13.6B | **Sector:** Industrials
+**Price:** $234.77 | **Market Cap:** $13.9B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -350,7 +370,7 @@
 
 ---
 
-### 15. WTW - Willis Towers Watson
+### 16. WTW - Willis Towers Watson
 **Quality:** 58/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
 **Price:** $353.24 | **Market Cap:** $32.6B | **Sector:** Financials
 
@@ -370,29 +390,9 @@
 
 ---
 
-### 16. ALLE - Allegion
-**Quality:** 58/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $192.74 | **Market Cap:** $16.2B | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
-| Contraction Quality | 30/100 | 2 contractions: T1=6.5%, T2=9.2% |
-| Volume Pattern | 40/100 | Dry-up: 0.70 |
-| Pivot Proximity | 35/100 | +16.1% from pivot (EXTENDED - Very high chase risk) |
-| Relative Strength | 90/100 | RS Percentile: 85, Weighted RS: +27.1% |
-
-**Trade Setup:**
-- Original pivot: $166.04 (current price is +16.1% above)
-- TRADE MISSED: Entry at current level requires 22.6% stop distance — not a valid setup.
-- Action: Wait for new base formation and a new pivot point.
-- Guidance: Monitor only - pattern needs more development | WARNING: Stock is +16.1% above pivot - Minervini advises against chasing >5% above pivot
-
----
-
 ### 17. REGN - Regeneron Pharmaceuticals
 **Quality:** 58/100 (Weak VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $1001.37 | **Market Cap:** $103.3B | **Sector:** Health Care
+**Price:** $1001.37 | **Market Cap:** $103.6B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -412,7 +412,7 @@
 
 ### 18. EOG - EOG Resources
 **Quality:** 58/100 (Weak VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
-**Price:** $149.75 | **Market Cap:** $79.6B | **Sector:** Energy
+**Price:** $149.75 | **Market Cap:** $77.6B | **Sector:** Energy
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -432,7 +432,7 @@
 
 ### 19. CSX - CSX Corporation
 **Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $52.68 | **Market Cap:** $96.9B | **Sector:** Industrials
+**Price:** $52.68 | **Market Cap:** $97.1B | **Sector:** Industrials
 
 | Component | Score | Details |
 |-----------|-------|---------|
@@ -479,8 +479,8 @@
 | Communication Services | 4 |
 
 ### API Usage
-- **API Calls Made:** 410
-- **Cache Entries:** 410
+- **API Calls Made:** 409
+- **Cache Entries:** 409
 
 ---
 
