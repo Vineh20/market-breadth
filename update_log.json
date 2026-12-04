@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03T21:40:35.252094Z",
+  "last_updated": "2026-12-04T11:09:53.938966Z",
   "latest_date": "2026-12-03",
   "ratio": 0.64,
-  "ratio5": 1.82,
-  "up25q": 84,
-  "dn25q": 44,
+  "ratio5": 1.79,
+  "up25q": 83,
+  "dn25q": 43,
   "up4": 19,
   "dn4": 9,
   "primary_trend": "BULL",
@@ -12,6 +12,6 @@
   "extreme_zone": "NORMAL",
   "regime": "BULL",
   "signal": "WAIT",
-  "t2108_approx": 62.3,
+  "t2108_approx": 62.4,
   "total_rows": 200
 }
