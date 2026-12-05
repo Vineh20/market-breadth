@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-04 11:37:27
-**S&P 500:** $7405.98
-**QQQ:** $672.16
+**Generated:** 2026-12-05 04:32:07
+**S&P 500:** $7297.07
+**QQQ:** $654.41
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Current State** | 🟡 **Rally Attempt (Day 1-3)** |
+| **Current State** | 🔴 **Correction** |
 | **Quality Score** | **0/100** |
 | **Signal** | No FTD |
 | **Exposure Guidance** | 0-25% |
@@ -23,33 +23,17 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | RALLY_ATTEMPT | $7405.98 | $7818.93 | -5.3% | 2026-12-02 ($7401.26) |
-| NASDAQ/QQQ | RALLY_ATTEMPT | $672.16 | $759.66 | -11.5% | 2026-12-02 ($666.26) |
-
----
-
-## Rally Attempt Details
-
-### S&P 500
-
-- **Swing Low:** 2026-12-02 ($7401.26, -5.3% decline)
-- **Rally Day 1:** 2026-12-03
-- **Current Day Count:** 1
-
-### NASDAQ/QQQ
-
-- **Swing Low:** 2026-12-02 ($666.26, -12.3% decline)
-- **Rally Day 1:** 2026-12-03
-- **Current Day Count:** 1
+| S&P 500 | CORRECTION | $7297.07 | $7818.93 | -6.7% | 2026-12-04 ($7297.07) |
+| NASDAQ/QQQ | CORRECTION | $654.41 | $759.66 | -13.8% | 2026-12-04 ($654.41) |
 
 ---
 
 ## Post-FTD Health
 
-- **Power Trend:** No (1/3 conditions)
-  - 21 EMA: $7386.34 (< 50 SMA: $7569.13)
+- **Power Trend:** No (0/3 conditions)
+  - 21 EMA: $7378.22 (< 50 SMA: $7560.99)
   - 50 SMA Rising: No
-  - Price above 21 EMA: Yes
+  - Price above 21 EMA: No
 
 ---
 
@@ -57,21 +41,21 @@
 
 **Recommended Exposure:** 0-25%
 
-- Rally attempt in progress (Day 1-3)
-- Too early to act - wait for Day 4+
-- Prepare watchlists, research leaders
-- Monitor for rally failure (close below swing low)
+- Market in correction, no rally attempt yet
+- Stay defensive, preserve capital
+- Build watchlists of relative strength leaders
+- Wait for first up day to start rally count
 
 ---
 
 ## Key Watch Levels
 
 **S&P 500:**
-- Swing Low: $7401.26 (2026-12-02)
+- Swing Low: $7297.07 (2026-12-04)
 - Lookback High: $7818.93
 
 **NASDAQ/QQQ:**
-- Swing Low: $666.26 (2026-12-02)
+- Swing Low: $654.41 (2026-12-04)
 - Lookback High: $759.66
 
 ---
