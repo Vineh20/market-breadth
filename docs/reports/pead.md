@@ -1,5 +1,5 @@
 # PEAD Screener Report - Post-Earnings Announcement Drift
-**Generated:** 2026-11-29 21:36:34
+**Generated:** 2026-12-06 21:39:52
 **Mode:** A (FMP Earnings Calendar)
 **Lookback:** 14 days
 **Watch Window:** 5 weeks
@@ -10,12 +10,12 @@
 
 | Stage | Count |
 |-------|-------|
-| Total Screened | 2 |
+| Total Screened | 3 |
 | BREAKOUT | 0 |
 | SIGNAL_READY | 1 |
-| MONITORING | 1 |
+| MONITORING | 2 |
 | EXPIRED | 0 |
-| Timing unknown | 0 of 9 |
+| Timing unknown | 0 of 4 |
 
 ---
 
@@ -29,22 +29,22 @@ No stocks in this stage.
 ## SIGNAL_READY (1 stock)
 *Red candle pullback identified, awaiting breakout*
 
-### 1. FUBO 
-**Price:** $5.25 | **Earnings:** 2026-11-17 (bmo) | **Gap:** +4.9% | **Weeks Since:** 1
-**PEAD Score:** 35.8/100 (Weak)
+### 1. BILI 
+**Price:** $11.59 | **Earnings:** 2026-11-24 (bmo) | **Gap:** -5.8% | **Weeks Since:** 1
+**PEAD Score:** 50.2/100 (Weak)
 
 | Component | Score | Weight | Weighted |
 |-----------|-------|--------|----------|
-| Setup Quality | 60 | 30% | 18.0 |
+| Setup Quality | 50 | 30% | 15.0 |
 | Breakout Strength | 0 | 25% | 0.0 |
-| Liquidity | 15 | 25% | 3.8 |
+| Liquidity | 85 | 25% | 21.2 |
 | Risk/Reward | 70 | 20% | 14.0 |
 
-**Red Candle:** Week of 2026-11-23 | High: $5.87 | Low: $5.00
+**Red Candle:** Week of 2026-11-30 | High: $12.21 | Low: $11.52
 
 **Trade Setup:**
-- Trigger: Close above $5.87 on green weekly candle
-- Stop (if triggered): $5.00
+- Trigger: Close above $12.21 on green weekly candle
+- Stop (if triggered): $11.52
 - Action: Set alert at red candle high
 - Guidance: Not actionable
 
@@ -52,18 +52,37 @@ No stocks in this stage.
 
 ---
 
-## MONITORING (1 stock)
+## MONITORING (2 stocks)
 *Post-earnings gap-up, no red candle yet*
 
-### 1. BILI 
-**Price:** $12.20 | **Earnings:** 2026-11-24 (bmo) | **Gap:** -5.8% | **Weeks Since:** 0
-**PEAD Score:** 36.8/100 (Weak)
+### 1. DOCU 
+**Price:** $88.28 | **Earnings:** 2026-12-03 (amc) | **Gap:** +14.3% | **Weeks Since:** 0
+**PEAD Score:** 52.5/100 (Weak)
+
+| Component | Score | Weight | Weighted |
+|-----------|-------|--------|----------|
+| Setup Quality | 75 | 30% | 22.5 |
+| Breakout Strength | 0 | 25% | 0.0 |
+| Liquidity | 100 | 25% | 25.0 |
+| Risk/Reward | 25 | 20% | 5.0 |
+
+**Red Candle:** Not yet formed
+
+**Trade Setup:**
+- Action: Monitor for red candle formation
+- Guidance: Not actionable
+
+---
+
+### 2. NIO 
+**Price:** $2.40 | **Earnings:** 2026-12-01 (bmo) | **Gap:** -4.5% | **Weeks Since:** 0
+**PEAD Score:** 25.5/100 (Weak)
 
 | Component | Score | Weight | Weighted |
 |-----------|-------|--------|----------|
 | Setup Quality | 35 | 30% | 10.5 |
 | Breakout Strength | 0 | 25% | 0.0 |
-| Liquidity | 85 | 25% | 21.2 |
+| Liquidity | 40 | 25% | 10.0 |
 | Risk/Reward | 25 | 20% | 5.0 |
 
 **Red Candle:** Not yet formed
@@ -84,9 +103,9 @@ No stocks in this stage.
 ---
 
 ## API Usage
-- **API Calls Made:** 19
-- **Budget Remaining:** 181
-- **Cache Entries:** 19
+- **API Calls Made:** 9
+- **Budget Remaining:** 191
+- **Cache Entries:** 9
 
 ---
 

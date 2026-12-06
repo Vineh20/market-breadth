@@ -1,6 +1,6 @@
-# Upcoming Earnings Calendar - Week of December 01 to December 03, 2026
+# Upcoming Earnings Calendar - Week of December 09 to December 10, 2026
 
-**Report Generated**: November 29, 2026
+**Report Generated**: December 06, 2026
 **Data Source**: FMP API (US stocks, Mid-cap and above, >$2B market cap)
 **Coverage Period**: Next 7 days
 **Total Companies**: 2
@@ -10,23 +10,23 @@
 ## Executive Summary
 
 - **Total Companies Reporting**: 2
-- **Mega/Large Cap (>$10B)**: 1
-- **Mid Cap ($2B-$10B)**: 1
-- **Peak Day**: Tuesday (1 companies)
+- **Mega/Large Cap (>$10B)**: 2
+- **Mid Cap ($2B-$10B)**: 0
+- **Peak Day**: Wednesday (1 companies)
 
 ---
 
-## Tuesday, December 01, 2026
+## Wednesday, December 09, 2026
 
 ### Before Market Open (BMO)
 
-| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
-|--------|---------|------------|--------|----------|--------------|
-| NIO | NIO Inc. | $6.8B | Consumer Cyclical | $-0.03 | $4.9B |
+*No earnings announcements*
 
 ### After Market Close (AMC)
 
-*No earnings announcements*
+| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
+|--------|---------|------------|--------|----------|--------------|
+| ADBE | Adobe Inc. | $85.1B | Technology | $6.33 | $6.8B |
 
 ### Time Not Announced (TAS)
 
@@ -34,7 +34,7 @@
 
 ---
 
-## Thursday, December 03, 2026
+## Thursday, December 10, 2026
 
 ### Before Market Open (BMO)
 
@@ -44,7 +44,7 @@
 
 | Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
 |--------|---------|------------|--------|----------|--------------|
-| DOCU | DocuSign, Inc. | $15.1B | Technology | $1.18 | $889M |
+| COST | Costco Wholesale Corporation | $489.7B | Consumer Defensive | $4.89 | $74.7B |
 
 ### Time Not Announced (TAS)
 
@@ -55,15 +55,15 @@
 ## Key Observations
 
 ### Highest Market Cap Companies This Week
-1. DocuSign, Inc. (DOCU) - $15.1B - Thu AMC
-2. NIO Inc. (NIO) - $6.8B - Tue BMO
+1. Costco Wholesale Corporation (COST) - $489.7B - Thu AMC
+2. Adobe Inc. (ADBE) - $85.1B - Wed AMC
 
 ### Sector Distribution
-- **Consumer Cyclical**: 1 companies
 - **Technology**: 1 companies
+- **Consumer Defensive**: 1 companies
 
 ### Trading Considerations
-- **Peak Day**: Tuesday with 1 earnings announcements
+- **Peak Day**: Wednesday with 1 earnings announcements
 - **Pre-Market Focus**: BMO announcements before 9:30 AM ET
 - **After-Hours Focus**: AMC announcements after 4:00 PM ET
 
