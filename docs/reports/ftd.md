@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-10 11:23:20
-**S&P 500:** $7258.07
-**QQQ:** $653.69
+**Generated:** 2026-12-11 12:10:57
+**S&P 500:** $7046.57
+**QQQ:** $632.60
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Current State** | 🟡 **Rally Attempt (Day 1-3)** |
+| **Current State** | 🔴 **Correction** |
 | **Quality Score** | **0/100** |
 | **Signal** | No FTD |
 | **Exposure Guidance** | 0-25% |
@@ -23,31 +23,15 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | RALLY_ATTEMPT | $7258.07 | $7818.93 | -7.2% | 2026-12-07 ($7222.54) |
-| NASDAQ/QQQ | RALLY_ATTEMPT | $653.69 | $759.66 | -13.9% | 2026-12-07 ($644.16) |
-
----
-
-## Rally Attempt Details
-
-### S&P 500
-
-- **Swing Low:** 2026-12-07 ($7222.54, -7.5% decline)
-- **Rally Day 1:** 2026-12-08
-- **Current Day Count:** 2
-
-### NASDAQ/QQQ
-
-- **Swing Low:** 2026-12-07 ($644.16, -14.3% decline)
-- **Rally Day 1:** 2026-12-08
-- **Current Day Count:** 2
+| S&P 500 | CORRECTION | $7046.57 | $7818.93 | -9.9% | 2026-12-10 ($7046.57) |
+| NASDAQ/QQQ | CORRECTION | $632.60 | $759.66 | -16.7% | 2026-12-10 ($632.60) |
 
 ---
 
 ## Post-FTD Health
 
 - **Power Trend:** No (0/3 conditions)
-  - 21 EMA: $7345.59 (< 50 SMA: $7533.78)
+  - 21 EMA: $7318.40 (< 50 SMA: $7521.68)
   - 50 SMA Rising: No
   - Price above 21 EMA: No
 
@@ -57,21 +41,21 @@
 
 **Recommended Exposure:** 0-25%
 
-- Rally attempt in progress (Day 1-3)
-- Too early to act - wait for Day 4+
-- Prepare watchlists, research leaders
-- Monitor for rally failure (close below swing low)
+- Market in correction, no rally attempt yet
+- Stay defensive, preserve capital
+- Build watchlists of relative strength leaders
+- Wait for first up day to start rally count
 
 ---
 
 ## Key Watch Levels
 
 **S&P 500:**
-- Swing Low: $7222.54 (2026-12-07)
+- Swing Low: $7046.57 (2026-12-10)
 - Lookback High: $7818.93
 
 **NASDAQ/QQQ:**
-- Swing Low: $644.16 (2026-12-07)
+- Swing Low: $632.60 (2026-12-10)
 - Lookback High: $759.66
 
 ---
