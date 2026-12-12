@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-11 12:10:57
-**S&P 500:** $7046.57
-**QQQ:** $632.60
+**Generated:** 2026-12-12 12:24:14
+**S&P 500:** $7066.17
+**QQQ:** $640.57
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Current State** | 🔴 **Correction** |
+| **Current State** | 🟡 **Rally Attempt (Day 1-3)** |
 | **Quality Score** | **0/100** |
 | **Signal** | No FTD |
 | **Exposure Guidance** | 0-25% |
@@ -23,15 +23,31 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | CORRECTION | $7046.57 | $7818.93 | -9.9% | 2026-12-10 ($7046.57) |
-| NASDAQ/QQQ | CORRECTION | $632.60 | $759.66 | -16.7% | 2026-12-10 ($632.60) |
+| S&P 500 | RALLY_ATTEMPT | $7066.17 | $7818.93 | -9.6% | 2026-12-10 ($7046.57) |
+| NASDAQ/QQQ | RALLY_ATTEMPT | $640.57 | $759.66 | -15.7% | 2026-12-10 ($632.60) |
+
+---
+
+## Rally Attempt Details
+
+### S&P 500
+
+- **Swing Low:** 2026-12-10 ($7046.57, -9.2% decline)
+- **Rally Day 1:** 2026-12-11
+- **Current Day Count:** 1
+
+### NASDAQ/QQQ
+
+- **Swing Low:** 2026-12-10 ($632.60, -13.2% decline)
+- **Rally Day 1:** 2026-12-11
+- **Current Day Count:** 1
 
 ---
 
 ## Post-FTD Health
 
 - **Power Trend:** No (0/3 conditions)
-  - 21 EMA: $7318.40 (< 50 SMA: $7521.68)
+  - 21 EMA: $7295.47 (< 50 SMA: $7509.68)
   - 50 SMA Rising: No
   - Price above 21 EMA: No
 
@@ -41,10 +57,10 @@
 
 **Recommended Exposure:** 0-25%
 
-- Market in correction, no rally attempt yet
-- Stay defensive, preserve capital
-- Build watchlists of relative strength leaders
-- Wait for first up day to start rally count
+- Rally attempt in progress (Day 1-3)
+- Too early to act - wait for Day 4+
+- Prepare watchlists, research leaders
+- Monitor for rally failure (close below swing low)
 
 ---
 
