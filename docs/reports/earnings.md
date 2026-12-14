@@ -1,6 +1,6 @@
-# Upcoming Earnings Calendar - Week of December 09 to December 10, 2026
+# Upcoming Earnings Calendar - Week of December 17 to December 18, 2026
 
-**Report Generated**: December 06, 2026
+**Report Generated**: December 14, 2026
 **Data Source**: FMP API (US stocks, Mid-cap and above, >$2B market cap)
 **Coverage Period**: Next 7 days
 **Total Companies**: 2
@@ -12,11 +12,11 @@
 - **Total Companies Reporting**: 2
 - **Mega/Large Cap (>$10B)**: 2
 - **Mid Cap ($2B-$10B)**: 0
-- **Peak Day**: Wednesday (1 companies)
+- **Peak Day**: Thursday (1 companies)
 
 ---
 
-## Wednesday, December 09, 2026
+## Thursday, December 17, 2026
 
 ### Before Market Open (BMO)
 
@@ -26,7 +26,7 @@
 
 | Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
 |--------|---------|------------|--------|----------|--------------|
-| ADBE | Adobe Inc. | $85.1B | Technology | $6.33 | $6.8B |
+| NKE | NIKE, Inc. | $50.7B | Consumer Cyclical | $0.39 | $11.1B |
 
 ### Time Not Announced (TAS)
 
@@ -34,17 +34,17 @@
 
 ---
 
-## Thursday, December 10, 2026
+## Friday, December 18, 2026
 
 ### Before Market Open (BMO)
 
-*No earnings announcements*
+| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
+|--------|---------|------------|--------|----------|--------------|
+| CCL | Carnival Corporation & plc | $39.6B | Consumer Cyclical | $0.22 | $6.5B |
 
 ### After Market Close (AMC)
 
-| Ticker | Company | Market Cap | Sector | EPS Est. | Revenue Est. |
-|--------|---------|------------|--------|----------|--------------|
-| COST | Costco Wholesale Corporation | $489.7B | Consumer Defensive | $4.89 | $74.7B |
+*No earnings announcements*
 
 ### Time Not Announced (TAS)
 
@@ -55,15 +55,14 @@
 ## Key Observations
 
 ### Highest Market Cap Companies This Week
-1. Costco Wholesale Corporation (COST) - $489.7B - Thu AMC
-2. Adobe Inc. (ADBE) - $85.1B - Wed AMC
+1. NIKE, Inc. (NKE) - $50.7B - Thu AMC
+2. Carnival Corporation & plc (CCL) - $39.6B - Fri BMO
 
 ### Sector Distribution
-- **Technology**: 1 companies
-- **Consumer Defensive**: 1 companies
+- **Consumer Cyclical**: 2 companies
 
 ### Trading Considerations
-- **Peak Day**: Wednesday with 1 earnings announcements
+- **Peak Day**: Thursday with 1 earnings announcements
 - **Pre-Market Focus**: BMO announcements before 9:30 AM ET
 - **After-Hours Focus**: AMC announcements after 4:00 PM ET
 
