@@ -1,346 +1,671 @@
 # Stockbee Momentum Burst Report
 
-Generated at: 2026-12-15 16:57:52
+Generated at: 2026-12-16 10:18:42
 Market gate: `neutral`
 Input mode: `symbols`
 
 ## Summary
 
 - Symbols processed: 503
-- Non-rejected candidates: 25
-- Rejected candidates: 478
+- Non-rejected candidates: 50
+- Rejected candidates: 437
 
 | State | Count |
 |---|---:|
-| ACTIONABLE_DAY1 | 0 |
-| MANUAL_REVIEW | 0 |
+| ACTIONABLE_DAY1 | 2 |
+| MANUAL_REVIEW | 16 |
 | MANUAL_REVIEW_ONLY | 0 |
-| WATCH_ONLY | 25 |
-| REJECTED | 478 |
+| WATCH_ONLY | 48 |
+| REJECTED | 437 |
 
 ## Candidates
 
-### CBOE — Watch / 66
+### PEP — A- / 84
 
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 370.49, day gain 0.85%, dollar gain 5.49
-- Volume: 216,287 (0.31x previous day, 0.22x 20d avg)
-- Close location: 93.3%
-- Base: 20 days, width 12.39%
-- Entry / stop reference: 370.49 / 362.69 (2.11% risk to stop)
+- State: `ACTIONABLE_DAY1`
+- Trigger: `range_expansion` (dollar_breakout, range_expansion, 9m_volume)
+- Price: close 138.81, day gain 3.61%, dollar gain 3.24
+- Volume: 13,863,200 (1.37x previous day, 1.58x 20d avg)
+- Close location: 92.61%
+- Base: 20 days, width 10.63%
+- Entry / stop reference: 138.81 / 133.92 (3.52% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+- Downstream action: Send to technical-analyst, then position-sizer if chart review passes.
 
-### SOLV — Watch / 66
+### EIX — A- / 81
 
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 87.72, day gain 2.87%, dollar gain 1.7
-- Volume: 214,529 (0.22x previous day, 0.22x 20d avg)
-- Close location: 100.0%
-- Base: 20 days, width 7.48%
-- Entry / stop reference: 87.72 / 85.57 (2.45% risk to stop)
+- State: `ACTIONABLE_DAY1`
+- Trigger: `range_expansion` (dollar_breakout, range_expansion)
+- Price: close 62.88, day gain 3.73%, dollar gain 1.28
+- Volume: 6,698,400 (1.36x previous day, 2.11x 20d avg)
+- Close location: 72.61%
+- Base: 20 days, width 9.16%
+- Entry / stop reference: 62.88 / 60.6 (3.63% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+- Downstream action: Send to technical-analyst, then position-sizer if chart review passes.
 
-### VEEV — Watch / 66
+### KR — B / 79
 
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 267.31, day gain 0.8%, dollar gain 1.0
-- Volume: 205,319 (0.14x previous day, 0.12x 20d avg)
-- Close location: 82.74%
-- Base: 6 days, width 8.89%
-- Entry / stop reference: 267.31 / 261.03 (2.35% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### EQIX — Watch / 65
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 1013.76, day gain 3.61%, dollar gain 14.31
-- Volume: 159,255 (0.4x previous day, 0.23x 20d avg)
-- Close location: 84.09%
-- Base: 20 days, width 10.62%
-- Entry / stop reference: 1013.76 / 992.04 (2.14% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### ORCL — Watch / 64
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
-- Price: close 109.12, day gain 10.67%, dollar gain 6.09
-- Volume: 54,380,158 (0.8x previous day, 1.66x 20d avg)
-- Close location: 95.53%
-- Base: 7 days, width 11.74%
-- Entry / stop reference: 109.12 / 101.58 (6.91% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### AJG — Watch / 63
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 273.31, day gain 0.1%, dollar gain 1.08
-- Volume: 451,523 (0.22x previous day, 0.32x 20d avg)
-- Close location: 62.37%
-- Base: 20 days, width 8.87%
-- Entry / stop reference: 273.31 / 270.65 (0.97% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### GDDY — Watch / 63
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 103.37, day gain 1.18%, dollar gain 1.27
-- Volume: 1,002,585 (0.32x previous day, 0.37x 20d avg)
-- Close location: 98.07%
-- Base: 19 days, width 13.68%
-- Entry / stop reference: 103.37 / 101.34 (1.96% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### NTAP — Watch / 62
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 169.06, day gain 2.52%, dollar gain 3.55
-- Volume: 412,043 (0.36x previous day, 0.19x 20d avg)
-- Close location: 100.0%
-- Base: 12 days, width 11.92%
-- Entry / stop reference: 169.06 / 165.45 (2.14% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### SBAC — Watch / 62
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 180.24, day gain 1.32%, dollar gain 2.28
-- Volume: 225,636 (0.31x previous day, 0.26x 20d avg)
-- Close location: 68.19%
-- Base: 20 days, width 14.15%
-- Entry / stop reference: 180.24 / 177.56 (1.49% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### A — Watch / 61
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 176.53, day gain 1.04%, dollar gain 1.62
-- Volume: 385,735 (0.28x previous day, 0.2x 20d avg)
-- Close location: 66.41%
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (dollar_breakout, range_expansion)
+- Price: close 68.34, day gain 2.12%, dollar gain 1.25
+- Volume: 6,933,500 (1.21x previous day, 1.07x 20d avg)
+- Close location: 91.79%
 - Base: 20 days, width 11.21%
-- Entry / stop reference: 176.53 / 173.55 (1.69% risk to stop)
+- Entry / stop reference: 68.34 / 66.44 (2.78% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### ECHO — Watch / 61
+### INCY — B / 77
 
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 95.01, day gain 1.39%, dollar gain 2.0
-- Volume: 900,785 (0.44x previous day, 0.27x 20d avg)
-- Close location: 58.62%
-- Base: 12 days, width 11.36%
-- Entry / stop reference: 95.01 / 93.01 (2.11% risk to stop)
+- State: `MANUAL_REVIEW`
+- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, range_expansion)
+- Price: close 123.46, day gain 5.9%, dollar gain 5.31
+- Volume: 2,219,700 (1.25x previous day, 1.46x 20d avg)
+- Close location: 75.03%
+- Base: 20 days, width 8.45%
+- Entry / stop reference: 123.46 / 117.6 (4.75% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### IRM — Watch / 59
+### PCG — B / 76
 
-- State: `WATCH_ONLY`
+- State: `MANUAL_REVIEW`
+- Trigger: `4pct_breakout` (4pct_breakout, range_expansion, 9m_volume)
+- Price: close 14.43, day gain 6.18%, dollar gain 0.62
+- Volume: 41,082,600 (1.48x previous day, 1.62x 20d avg)
+- Close location: 89.47%
+- Base: 20 days, width 14.13%
+- Entry / stop reference: 14.43 / 13.58 (5.89% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### SKYD — B / 76
+
+- State: `MANUAL_REVIEW`
+- Trigger: `4pct_breakout` (4pct_breakout, range_expansion, 9m_volume)
+- Price: close 7.74, day gain 9.63%, dollar gain 0.41
+- Volume: 38,389,200 (2.0x previous day, 2.59x 20d avg)
+- Close location: 70.31%
+- Base: 18 days, width 14.73%
+- Entry / stop reference: 7.74 / 7.29 (5.81% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### CPT — B / 74
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 98.19, day gain 1.59%, dollar gain 0.47
+- Volume: 1,742,300 (1.13x previous day, 1.61x 20d avg)
+- Close location: 64.49%
+- Base: 20 days, width 6.28%
+- Entry / stop reference: 98.19 / 96.61 (1.61% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### MCD — B / 74
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 287.52, day gain 1.32%, dollar gain 0.69
+- Volume: 5,057,300 (1.32x previous day, 1.15x 20d avg)
+- Close location: 73.9%
+- Base: 20 days, width 8.14%
+- Entry / stop reference: 287.52 / 283.67 (1.34% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### SOLV — B / 74
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 85.27, day gain 1.94%, dollar gain 0.22
+- Volume: 963,800 (1.06x previous day, 1.0x 20d avg)
+- Close location: 61.96%
+- Base: 20 days, width 7.63%
+- Entry / stop reference: 85.27 / 83.62 (1.94% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### SNPS — B / 72
+
+- State: `MANUAL_REVIEW`
+- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, range_expansion)
+- Price: close 453.55, day gain 4.26%, dollar gain 23.47
+- Volume: 3,037,900 (1.16x previous day, 1.53x 20d avg)
+- Close location: 75.76%
+- Base: 3 days, width 8.53%
+- Entry / stop reference: 453.55 / 429.17 (5.38% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### XEL — B / 72
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
+- Price: close 76.98, day gain 1.95%, dollar gain 1.05
+- Volume: 10,592,800 (1.07x previous day, 1.15x 20d avg)
+- Close location: 81.36%
+- Base: 20 days, width 9.95%
+- Entry / stop reference: 76.98 / 75.54 (1.87% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### AJG — B / 71
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 273.03, day gain -1.16%, dollar gain -4.63
+- Volume: 2,019,800 (2.14x previous day, 1.49x 20d avg)
+- Close location: 0.23%
+- Base: 20 days, width 8.38%
+- Entry / stop reference: 273.03 / 273.01 (0.01% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### CASY — B / 71
+
+- State: `MANUAL_REVIEW`
 - Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 104.67, day gain 2.71%, dollar gain 2.6
-- Volume: 303,840 (0.23x previous day, 0.19x 20d avg)
-- Close location: 80.62%
-- Base: 20 days, width 12.51%
-- Entry / stop reference: 104.67 / 102.07 (2.48% risk to stop)
+- Price: close 757.4, day gain 2.36%, dollar gain 11.25
+- Volume: 477,300 (1.04x previous day, 1.1x 20d avg)
+- Close location: 85.34%
+- Base: 20 days, width 11.37%
+- Entry / stop reference: 757.4 / 740.0 (2.3% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### CMG — B / 71
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (range_expansion, 9m_volume)
+- Price: close 37.69, day gain -5.8%, dollar gain -1.14
+- Volume: 39,348,600 (2.15x previous day, 2.81x 20d avg)
+- Close location: 38.37%
+- Base: 19 days, width 14.87%
+- Entry / stop reference: 37.69 / 36.75 (2.49% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### SBUX — B / 71
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
+- Price: close 104.43, day gain 1.63%, dollar gain 1.21
+- Volume: 10,421,000 (1.39x previous day, 1.37x 20d avg)
+- Close location: 79.17%
+- Base: 20 days, width 9.36%
+- Entry / stop reference: 104.43 / 102.72 (1.64% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### ESS — B / 70
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 273.74, day gain 1.97%, dollar gain 2.83
+- Volume: 355,200 (0.84x previous day, 0.69x 20d avg)
+- Close location: 84.23%
+- Base: 20 days, width 5.54%
+- Entry / stop reference: 273.74 / 268.56 (1.89% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### NOC — B / 70
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 574.49, day gain 1.06%, dollar gain 7.42
+- Volume: 743,500 (1.06x previous day, 1.02x 20d avg)
+- Close location: 70.54%
+- Base: 20 days, width 12.12%
+- Entry / stop reference: 574.49 / 566.3 (1.43% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### TSLA — B / 70
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (dollar_breakout, range_expansion, 9m_volume)
+- Price: close 362.57, day gain 3.84%, dollar gain 5.47
+- Volume: 44,125,600 (1.41x previous day, 1.25x 20d avg)
+- Close location: 62.83%
+- Base: 5 days, width 8.02%
+- Entry / stop reference: 362.57 / 349.03 (3.73% risk to stop)
 - Soft failure tags: recent_4pct_breakdown
 - Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### TKO — Watch / 59
+### REG — Watch / 69
 
 - State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 221.56, day gain 1.18%, dollar gain 2.56
-- Volume: 297,361 (0.21x previous day, 0.25x 20d avg)
-- Close location: 93.57%
-- Base: 12 days, width 13.01%
-- Entry / stop reference: 221.56 / 216.97 (2.07% risk to stop)
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 74.18, day gain 1.34%, dollar gain 0.23
+- Volume: 2,055,900 (1.14x previous day, 0.76x 20d avg)
+- Close location: 50.77%
+- Base: 20 days, width 5.28%
+- Entry / stop reference: 74.18 / 73.52 (0.89% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### URI — Watch / 59
+### WELL — Watch / 69
 
 - State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 1036.67, day gain 0.94%, dollar gain 5.16
-- Volume: 296,814 (0.44x previous day, 0.48x 20d avg)
-- Close location: 93.6%
-- Base: 12 days, width 14.19%
-- Entry / stop reference: 1036.67 / 1016.55 (1.94% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### DLR — Watch / 58
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 165.65, day gain 2.96%, dollar gain 2.51
-- Volume: 440,998 (0.21x previous day, 0.18x 20d avg)
-- Close location: 80.88%
-- Base: 20 days, width 12.78%
-- Entry / stop reference: 165.65 / 162.88 (1.67% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### RDDT — Watch / 58
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 95.34, day gain 1.31%, dollar gain 3.34
-- Volume: 2,037,991 (0.55x previous day, 0.51x 20d avg)
-- Close location: 94.19%
-- Base: 12 days, width 10.21%
-- Entry / stop reference: 95.34 / 88.45 (7.23% risk to stop)
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 253.83, day gain 1.0%, dollar gain 0.82
+- Volume: 2,934,600 (1.33x previous day, 1.0x 20d avg)
+- Close location: 52.1%
+- Base: 20 days, width 7.81%
+- Entry / stop reference: 253.83 / 251.22 (1.03% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### ANET — Watch / 57
+### AEP — Watch / 68
 
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 193.67, day gain 2.35%, dollar gain 1.61
-- Volume: 2,419,122 (0.37x previous day, 0.32x 20d avg)
-- Close location: 70.23%
-- Base: 11 days, width 13.75%
-- Entry / stop reference: 193.67 / 187.54 (3.17% risk to stop)
+- Price: close 122.81, day gain 1.35%, dollar gain 0.91
+- Volume: 3,867,700 (1.13x previous day, 1.14x 20d avg)
+- Close location: 75.11%
+- Base: 20 days, width 8.63%
+- Entry / stop reference: 122.81 / 121.12 (1.38% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### CDW — Watch / 57
+### AFL — Watch / 68
 
 - State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 169.33, day gain 1.64%, dollar gain 2.01
-- Volume: 369,791 (0.3x previous day, 0.29x 20d avg)
-- Close location: 93.52%
-- Base: 12 days, width 13.55%
-- Entry / stop reference: 169.33 / 165.0 (2.56% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### GNRC — Watch / 57
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 209.87, day gain 2.79%, dollar gain 4.3
-- Volume: 174,535 (0.3x previous day, 0.17x 20d avg)
-- Close location: 74.08%
-- Base: 7 days, width 14.24%
-- Entry / stop reference: 209.87 / 206.05 (1.82% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### UHS — Watch / 57
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 181.59, day gain 2.0%, dollar gain 3.8
-- Volume: 233,446 (0.56x previous day, 0.37x 20d avg)
-- Close location: 58.03%
-- Base: 18 days, width 13.18%
-- Entry / stop reference: 181.59 / 176.84 (2.62% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### WST — Watch / 57
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 368.19, day gain 0.75%, dollar gain 1.16
-- Volume: 191,027 (0.42x previous day, 0.23x 20d avg)
-- Close location: 59.73%
-- Base: 17 days, width 13.99%
-- Entry / stop reference: 368.19 / 362.12 (1.65% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
-
-### PLD — Watch / 56
-
-- State: `WATCH_ONLY`
-- Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 128.7, day gain 1.23%, dollar gain 1.2
-- Volume: 1,628,123 (0.41x previous day, 0.46x 20d avg)
-- Close location: 45.19%
-- Base: 20 days, width 5.92%
-- Entry / stop reference: 128.7 / 127.25 (1.13% risk to stop)
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 112.19, day gain -4.14%, dollar gain -1.63
+- Volume: 3,929,300 (2.12x previous day, 2.01x 20d avg)
+- Close location: 24.07%
+- Base: 20 days, width 10.01%
+- Entry / stop reference: 112.19 / 110.64 (1.38% risk to stop)
 - Soft failure tags: weak_close_location
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### PODD — Watch / 56
+### BMY — Watch / 68
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion, 9m_volume)
+- Price: close 54.87, day gain -8.4%, dollar gain -0.57
+- Volume: 47,470,900 (3.17x previous day, 3.96x 20d avg)
+- Close location: 60.0%
+- Base: 20 days, width 12.79%
+- Entry / stop reference: 54.87 / 53.4 (2.68% risk to stop)
+- Soft failure tags: recent_4pct_breakdown
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### SPGI — Watch / 68
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 446.66, day gain -2.88%, dollar gain -15.82
+- Volume: 2,435,800 (1.57x previous day, 1.81x 20d avg)
+- Close location: 7.47%
+- Base: 20 days, width 9.52%
+- Entry / stop reference: 446.66 / 445.31 (0.3% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### EW — Watch / 67
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 105.5, day gain -0.31%, dollar gain -1.1
+- Volume: 5,030,200 (1.3x previous day, 1.34x 20d avg)
+- Close location: 6.64%
+- Base: 20 days, width 6.89%
+- Entry / stop reference: 105.5 / 105.31 (0.18% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### HLT — Watch / 67
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 360.79, day gain -1.2%, dollar gain -6.71
+- Volume: 2,404,300 (1.02x previous day, 1.5x 20d avg)
+- Close location: 8.92%
+- Base: 20 days, width 6.55%
+- Entry / stop reference: 360.79 / 360.03 (0.21% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### JNJ — Watch / 67
 
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 141.8, day gain 3.32%, dollar gain 2.99
-- Volume: 459,767 (0.29x previous day, 0.29x 20d avg)
-- Close location: 96.62%
-- Base: 18 days, width 14.33%
-- Entry / stop reference: 141.8 / 137.51 (3.03% risk to stop)
+- Price: close 259.54, day gain 0.41%, dollar gain 3.48
+- Volume: 8,802,100 (1.11x previous day, 1.08x 20d avg)
+- Close location: 70.16%
+- Base: 20 days, width 12.42%
+- Entry / stop reference: 259.54 / 253.52 (2.32% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### SN — Watch / 56
+### L — Watch / 67
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 103.43, day gain -1.8%, dollar gain -2.31
+- Volume: 1,653,000 (1.18x previous day, 1.6x 20d avg)
+- Close location: 0.38%
+- Base: 20 days, width 7.68%
+- Entry / stop reference: 103.43 / 103.42 (0.01% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### WMT — Watch / 66
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion, 9m_volume)
+- Price: close 122.6, day gain -1.26%, dollar gain -1.96
+- Volume: 20,190,000 (1.04x previous day, 0.85x 20d avg)
+- Close location: 20.49%
+- Base: 20 days, width 7.97%
+- Entry / stop reference: 122.6 / 122.01 (0.48% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### HST — Watch / 65
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 24.48, day gain -2.31%, dollar gain -0.87
+- Volume: 8,273,600 (1.13x previous day, 1.16x 20d avg)
+- Close location: 5.43%
+- Base: 20 days, width 8.66%
+- Entry / stop reference: 24.48 / 24.43 (0.2% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### IDXX — Watch / 65
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 692.53, day gain -2.54%, dollar gain -23.24
+- Volume: 489,700 (1.18x previous day, 1.0x 20d avg)
+- Close location: 8.46%
+- Base: 20 days, width 8.64%
+- Entry / stop reference: 692.53 / 690.23 (0.33% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### MDLZ — Watch / 65
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion, 9m_volume)
+- Price: close 62.98, day gain -2.49%, dollar gain -1.82
+- Volume: 13,369,100 (1.31x previous day, 1.5x 20d avg)
+- Close location: 17.27%
+- Base: 20 days, width 7.09%
+- Entry / stop reference: 62.98 / 62.6 (0.6% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### STZ — Watch / 65
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 140.0, day gain -2.49%, dollar gain -5.82
+- Volume: 2,209,500 (1.37x previous day, 1.21x 20d avg)
+- Close location: 6.83%
+- Base: 20 days, width 9.24%
+- Entry / stop reference: 140.0 / 139.56 (0.31% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### BBY — Watch / 64
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 94.23, day gain -3.39%, dollar gain -4.01
+- Volume: 5,177,500 (1.6x previous day, 1.58x 20d avg)
+- Close location: 13.11%
+- Base: 20 days, width 11.83%
+- Entry / stop reference: 94.23 / 93.51 (0.76% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### CTAS — Watch / 64
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 220.56, day gain -1.13%, dollar gain -4.37
+- Volume: 2,034,800 (1.1x previous day, 0.96x 20d avg)
+- Close location: 3.06%
+- Base: 20 days, width 6.51%
+- Entry / stop reference: 220.56 / 220.42 (0.06% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### LHX — Watch / 64
 
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 245.25, day gain 2.5%, dollar gain 4.02
-- Volume: 481,387 (0.27x previous day, 0.18x 20d avg)
-- Close location: 56.3%
-- Base: 10 days, width 14.35%
-- Entry / stop reference: 245.25 / 241.36 (1.59% risk to stop)
+- Price: close 266.07, day gain 0.07%, dollar gain 0.95
+- Volume: 1,297,400 (0.8x previous day, 1.06x 20d avg)
+- Close location: 50.92%
+- Base: 20 days, width 9.54%
+- Entry / stop reference: 266.07 / 263.59 (0.93% risk to stop)
+- Soft failure tags: prior_3day_runup
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### MCK — Watch / 64
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 1054.81, day gain -1.51%, dollar gain -20.92
+- Volume: 725,700 (1.32x previous day, 1.04x 20d avg)
+- Close location: 15.17%
+- Base: 20 days, width 7.13%
+- Entry / stop reference: 1054.81 / 1050.93 (0.37% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### STE — Watch / 64
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 248.69, day gain -1.05%, dollar gain -4.82
+- Volume: 764,300 (1.44x previous day, 1.04x 20d avg)
+- Close location: 6.82%
+- Base: 20 days, width 7.26%
+- Entry / stop reference: 248.69 / 248.28 (0.16% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### CBOE — Watch / 63
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 367.36, day gain -1.9%, dollar gain -7.64
+- Volume: 705,500 (1.06x previous day, 0.7x 20d avg)
+- Close location: 13.66%
+- Base: 20 days, width 12.16%
+- Entry / stop reference: 367.36 / 365.67 (0.46% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### CLX — Watch / 63
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 111.18, day gain -1.95%, dollar gain -3.97
+- Volume: 2,066,100 (1.26x previous day, 0.93x 20d avg)
+- Close location: 0.74%
+- Base: 20 days, width 12.43%
+- Entry / stop reference: 111.18 / 111.15 (0.03% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### LYV — Watch / 63
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 193.62, day gain -1.18%, dollar gain -1.25
+- Volume: 4,373,900 (1.05x previous day, 1.6x 20d avg)
+- Close location: 39.41%
+- Base: 20 days, width 12.01%
+- Entry / stop reference: 193.62 / 191.48 (1.11% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### VRTX — Watch / 63
+
+- State: `WATCH_ONLY`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 529.5, day gain 1.56%, dollar gain 3.08
+- Volume: 1,255,700 (1.4x previous day, 0.93x 20d avg)
+- Close location: 56.17%
+- Base: 20 days, width 13.21%
+- Entry / stop reference: 529.5 / 521.17 (1.57% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
 
-### NRG — Watch / 55
+### CAH — Watch / 62
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 265.02, day gain -0.85%, dollar gain -2.58
+- Volume: 1,951,100 (1.08x previous day, 1.05x 20d avg)
+- Close location: 11.29%
+- Base: 20 days, width 8.26%
+- Entry / stop reference: 265.02 / 264.45 (0.22% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### GILD — Watch / 62
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 159.62, day gain -3.98%, dollar gain -4.19
+- Volume: 8,790,200 (1.35x previous day, 1.33x 20d avg)
+- Close location: 14.03%
+- Base: 20 days, width 8.95%
+- Entry / stop reference: 159.62 / 158.53 (0.68% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### HON — Watch / 62
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 224.17, day gain -1.58%, dollar gain -3.94
+- Volume: 2,086,100 (1.16x previous day, 0.76x 20d avg)
+- Close location: 1.33%
+- Base: 20 days, width 11.8%
+- Entry / stop reference: 224.17 / 224.08 (0.04% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### ISRG — Watch / 62
 
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
-- Price: close 103.72, day gain 3.88%, dollar gain 3.12
-- Volume: 899,058 (0.22x previous day, 0.25x 20d avg)
-- Close location: 85.73%
-- Base: 12 days, width 13.82%
-- Entry / stop reference: 103.72 / 100.27 (3.33% risk to stop)
+- Price: close 410.35, day gain 1.91%, dollar gain 1.86
+- Volume: 2,334,000 (0.77x previous day, 1.09x 20d avg)
+- Close location: 54.22%
+- Base: 20 days, width 13.5%
+- Entry / stop reference: 410.35 / 402.51 (1.91% risk to stop)
+- Soft failure tags: recent_4pct_breakdown
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### IT — Watch / 62
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion)
+- Price: close 176.02, day gain -1.66%, dollar gain -3.93
+- Volume: 928,400 (1.06x previous day, 1.04x 20d avg)
+- Close location: 43.63%
+- Base: 20 days, width 13.45%
+- Entry / stop reference: 176.02 / 172.8 (1.83% risk to stop)
+- Soft failure tags: weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### TJX — Watch / 62
+
+- State: `WATCH_ONLY`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 138.39, day gain 2.4%, dollar gain 1.59
+- Volume: 8,752,100 (1.27x previous day, 1.03x 20d avg)
+- Close location: 74.32%
+- Base: 20 days, width 13.36%
+- Entry / stop reference: 138.39 / 135.09 (2.38% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### COP — Watch / 61
+
+- State: `WATCH_ONLY`
+- Trigger: `range_expansion` (range_expansion, 9m_volume)
+- Price: close 125.27, day gain -2.41%, dollar gain -3.64
+- Volume: 10,094,200 (1.03x previous day, 1.54x 20d avg)
+- Close location: 0.46%
+- Base: 20 days, width 12.5%
+- Entry / stop reference: 125.27 / 125.25 (0.02% risk to stop)
+- Soft failure tags: recent_4pct_breakdown, weak_close_location
+- Reject reasons: none
+- Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
+
+### MSI — Watch / 61
+
+- State: `WATCH_ONLY`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 554.59, day gain 1.01%, dollar gain 4.07
+- Volume: 838,500 (0.67x previous day, 0.73x 20d avg)
+- Close location: 61.08%
+- Base: 20 days, width 10.42%
+- Entry / stop reference: 554.59 / 548.8 (1.04% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Watchlist/model-book candidate; wait for cleaner risk or follow-through.
