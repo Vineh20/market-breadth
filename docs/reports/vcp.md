@@ -1,5 +1,5 @@
 # VCP Screener Report - Minervini Volatility Contraction Pattern
-**Generated:** 2026-12-16 10:16:07
+**Generated:** 2026-12-17 03:22:27
 **Universe:** S&P 500 (503 stocks)
 
 ---
@@ -9,11 +9,11 @@
 | Stage | Count |
 |-------|-------|
 | Universe | 503 |
-| Pre-filter passed | 253 |
-| Trend Template passed | 138 |
-| VCP candidates | 137 |
+| Pre-filter passed | 238 |
+| Trend Template passed | 133 |
+| VCP candidates | 132 |
 
-**Showing top 20 of 137 candidates** (sorted by composite score)
+**Showing top 20 of 132 candidates** (sorted by composite score)
 
 ---
 
@@ -21,26 +21,26 @@
 
 | # | Symbol | Quality | State | Type | Price | Pivot Dist |
 |---|--------|---------|-------|------|-------|------------|
-| 1 | CSCO | 64 (Developing VCP) | Early-post-breakout | VCP-adjacent | $119.01 | +0.3% |
-| 2 | INCY | 61 (Developing VCP) | Pre-breakout | VCP-adjacent | $123.46 | -4.1% |
-| 3 | CBOE | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $367.36 | -3.0% |
-| 4 | AMGN | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $474.83 | -2.8% |
-| 5 | EXPD | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $199.36 | -0.2% |
-| 6 | SN | 56 (Weak VCP) | Overextended | VCP-adjacent | $239.26 | +2.8% |
-| 7 | IQV | 56 (Weak VCP)★ | Damaged | Damaged | $256.59 | -8.8% |
-| 8 | V | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $428.69 | -2.9% |
-| 9 | RVTY | 56 (Weak VCP)★ | Damaged | Damaged | $146.60 | -7.3% |
-| 10 | HAS | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $117.73 | -5.0% |
-| 11 | LYV | 56 (Weak VCP) | Breakout | VCP-adjacent | $193.62 | +2.5% |
-| 12 | VTRS | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $19.61 | -6.9% |
-| 13 | PG | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $172.72 | -3.1% |
-| 14 | PANW | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $430.13 | -0.5% |
-| 15 | CDW | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $166.60 | -4.5% |
-| 16 | MA | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $656.65 | -3.7% |
-| 17 | OKTA | 54 (Weak VCP)★ | Damaged | Damaged | $196.33 | -14.2% |
-| 18 | ADP | 54 (Weak VCP) | Pre-breakout | VCP-adjacent | $308.40 | -1.9% |
-| 19 | EW | 54 (Weak VCP) | Pre-breakout | VCP-adjacent | $105.50 | -3.2% |
-| 20 | ABNB | 54 (Weak VCP) | Pre-breakout | VCP-adjacent | $185.78 | -4.0% |
+| 1 | FFIV | 67 (Developing VCP) | Breakout | VCP-adjacent | $436.95 | +2.7% |
+| 2 | IQV | 66 (Developing VCP) | Pre-breakout | VCP-adjacent | $267.56 | -4.9% |
+| 3 | RVTY | 64 (Developing VCP) | Pre-breakout | VCP-adjacent | $156.16 | -1.3% |
+| 4 | CSCO | 64 (Developing VCP) | Early-post-breakout | VCP-adjacent | $120.15 | +1.3% |
+| 5 | OKTA | 60 (Developing VCP) | Pre-breakout | VCP-adjacent | $209.54 | -8.4% |
+| 6 | A | 60 (Developing VCP) | Pre-breakout | VCP-adjacent | $183.41 | -1.6% |
+| 7 | HUM | 59 (Weak VCP) | Pre-breakout | VCP-adjacent | $425.89 | -3.5% |
+| 8 | LH | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $379.70 | -2.3% |
+| 9 | CBOE | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $363.55 | -4.0% |
+| 10 | AMGN | 58 (Weak VCP) | Pre-breakout | VCP-adjacent | $466.91 | -4.4% |
+| 11 | VRSN | 57 (Weak VCP) | Pre-breakout | VCP-adjacent | $327.73 | -4.7% |
+| 12 | WAT | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $480.32 | -2.4% |
+| 13 | ADP | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $304.89 | -3.0% |
+| 14 | TMO | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $698.45 | -3.9% |
+| 15 | HAS | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $117.90 | -4.8% |
+| 16 | WELL | 56 (Weak VCP) | Pre-breakout | VCP-adjacent | $253.16 | -0.1% |
+| 17 | NDSN | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $325.60 | -3.7% |
+| 18 | PG | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $172.78 | -3.1% |
+| 19 | ANET | 55 (Weak VCP) | Pre-breakout | VCP-adjacent | $204.11 | -6.1% |
+| 20 | CDW | 54 (Weak VCP) | Pre-breakout | VCP-adjacent | $173.81 | -8.0% |
 
 ★ = State Cap applied (rating downgraded from raw score)
 
@@ -52,77 +52,197 @@ No actionable pre-breakout candidates found.
 
 ## Section B: Extended / Quality VCP (20 stocks)
 
-### 1. CSCO - Cisco
-**Quality:** 64/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
-**Price:** $119.01 | **Market Cap:** $469.2B | **Sector:** Information Technology
+### 1. FFIV - F5, Inc.
+**Quality:** 67/100 (Developing VCP) | **State:** Breakout | **Type:** VCP-adjacent
+**Price:** $436.95 | **Market Cap:** $23.4B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
-| Contraction Quality | 30/100 | 2 contractions: T1=16.2%, T2=12.7% |
-| Volume Pattern | 40/100 | Dry-up: 1.32 |
-| Pivot Proximity | 90/100 | +0.3% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 80/100 | RS Percentile: 79, Weighted RS: +27.6% |
+| Contraction Quality | 30/100 | 2 contractions: T1=15.7%, T2=11.6% |
+| Volume Pattern | 50/100 | Dry-up: 1.49 |
+| Pivot Proximity | 100/100 | +2.7% from pivot (BREAKOUT CONFIRMED) |
+| Relative Strength | 80/100 | RS Percentile: 78, Weighted RS: +29.7% |
 
 **Trade Setup:**
-- Pivot: $118.65
-- Stop-loss: $102.54
-- Risk: 13.8%
+- Pivot: $425.61
+- Stop-loss: $372.45
+- Risk: 14.8%
 - Guidance: Watchlist - wait for tighter contraction near pivot
 
 ---
 
-### 2. INCY - Incyte
-**Quality:** 61/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $123.46 | **Market Cap:** $25.2B | **Sector:** Health Care
+### 2. IQV - IQVIA
+**Quality:** 66/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $267.56 | **Market Cap:** $42.2B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 30/100 | 2 contractions: T1=7.7%, T2=16.3% |
-| Volume Pattern | 40/100 | Dry-up: 0.99 |
-| Pivot Proximity | 75/100 | -4.1% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 60/100 | RS Percentile: 47, Weighted RS: +20.1% |
+| Contraction Quality | 30/100 | 2 contractions: T1=11.3%, T2=13.2% |
+| Volume Pattern | 50/100 | Dry-up: 0.87 |
+| Pivot Proximity | 75/100 | -4.9% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 80/100 | RS Percentile: 77, Weighted RS: +29.7% |
 
 **Trade Setup:**
-- Pivot: $128.72
-- Stop-loss: $106.70
-- Risk: 13.6%
+- Pivot: $281.24
+- Stop-loss: $241.54
+- Risk: 9.7%
 - Guidance: Watchlist - wait for tighter contraction near pivot
 
 ---
 
-### 3. CBOE - Cboe Global Markets
-**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $367.36 | **Market Cap:** $41.1B | **Sector:** Financials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=7.7% |
-| Volume Pattern | 40/100 | Dry-up: 0.84 |
-| Pivot Proximity | 75/100 | -3.0% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 90/100 | RS Percentile: 91, Weighted RS: +37.6% |
-
-**Trade Setup:**
-- Pivot: $378.83
-- Stop-loss: $346.19
-- Risk: 5.8%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 4. AMGN - Amgen
-**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $474.83 | **Market Cap:** $256.9B | **Sector:** Health Care
+### 3. RVTY - Revvity
+**Quality:** 64/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $156.16 | **Market Cap:** $16.4B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 40/100 | Dry-up: 0.97 |
-| Pivot Proximity | 75/100 | -2.8% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 90/100 | RS Percentile: 92, Weighted RS: +38.4% |
+| Volume Pattern | 60/100 | Dry-up: 0.62 |
+| Pivot Proximity | 90/100 | -1.3% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 90/100 | RS Percentile: 92, Weighted RS: +45.6% |
+
+**Trade Setup:**
+- Pivot: $158.22
+- Stop-loss: N/A
+- Risk: N/A
+- Guidance: Watchlist - wait for tighter contraction near pivot
+
+---
+
+### 4. CSCO - Cisco
+**Quality:** 64/100 (Developing VCP) | **State:** Early-post-breakout | **Type:** VCP-adjacent
+**Price:** $120.15 | **Market Cap:** $466.9B | **Sector:** Information Technology
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
+| Contraction Quality | 30/100 | 2 contractions: T1=16.2%, T2=12.7% |
+| Volume Pattern | 40/100 | Dry-up: 1.28 |
+| Pivot Proximity | 90/100 | +1.3% from pivot (ABOVE PIVOT (within 3%)) |
+| Relative Strength | 80/100 | RS Percentile: 77, Weighted RS: +29.7% |
+
+**Trade Setup:**
+- Pivot: $118.65
+- Stop-loss: $102.54
+- Risk: 14.7%
+- Guidance: Watchlist - wait for tighter contraction near pivot
+
+---
+
+### 5. OKTA - Okta, Inc.
+**Quality:** 60/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $209.54 | **Market Cap:** $36.1B | **Sector:** Information Technology
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 30/100 | 2 contractions: T1=21.9%, T2=28.2% |
+| Volume Pattern | 30/100 | Dry-up: 1.01 |
+| Pivot Proximity | 45/100 | -8.4% from pivot (DEVELOPING (8-10% below)) |
+| Relative Strength | 100/100 | RS Percentile: 98, Weighted RS: +84.8% |
+
+**Trade Setup:**
+- Pivot: $228.72
+- Stop-loss: $162.54
+- Risk: 22.4%
+- Guidance: Watchlist - wait for tighter contraction near pivot
+
+---
+
+### 6. A - Agilent Technologies
+**Quality:** 60/100 (Developing VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $183.41 | **Market Cap:** $49.5B | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=6.9% |
+| Volume Pattern | 40/100 | Dry-up: 0.76 |
+| Pivot Proximity | 90/100 | -1.6% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 90/100 | RS Percentile: 89, Weighted RS: +38.6% |
+
+**Trade Setup:**
+- Pivot: $186.33
+- Stop-loss: $171.81
+- Risk: 6.3%
+- Guidance: Watchlist - wait for tighter contraction near pivot
+
+---
+
+### 7. HUM - Humana
+**Quality:** 59/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $425.89 | **Market Cap:** $50.1B | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 0 contractions:  |
+| Volume Pattern | 40/100 | Dry-up: 0.87 |
+| Pivot Proximity | 75/100 | -3.5% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 100/100 | RS Percentile: 95, Weighted RS: +52.5% |
+
+**Trade Setup:**
+- Pivot: $441.32
+- Stop-loss: N/A
+- Risk: N/A
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 8. LH - Labcorp
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $379.70 | **Market Cap:** $30.4B | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 0 contractions:  |
+| Volume Pattern | 40/100 | Dry-up: 0.95 |
+| Pivot Proximity | 75/100 | -2.3% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 89, Weighted RS: +37.0% |
+
+**Trade Setup:**
+- Pivot: $388.81
+- Stop-loss: N/A
+- Risk: N/A
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 9. CBOE - Cboe Global Markets
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $363.55 | **Market Cap:** $41.8B | **Sector:** Financials
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=7.7% |
+| Volume Pattern | 40/100 | Dry-up: 0.73 |
+| Pivot Proximity | 75/100 | -4.0% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 91, Weighted RS: +41.3% |
+
+**Trade Setup:**
+- Pivot: $378.83
+- Stop-loss: $346.19
+- Risk: 4.8%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 10. AMGN - Amgen
+**Quality:** 58/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $466.91 | **Market Cap:** $251.0B | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 0 contractions:  |
+| Volume Pattern | 40/100 | Dry-up: 0.87 |
+| Pivot Proximity | 75/100 | -4.4% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 88, Weighted RS: +36.3% |
 
 **Trade Setup:**
 - Pivot: $488.53
@@ -132,177 +252,157 @@ No actionable pre-breakout candidates found.
 
 ---
 
-### 5. EXPD - Expeditors International
+### 11. VRSN - Verisign
 **Quality:** 57/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $199.36 | **Market Cap:** $25.7B | **Sector:** Industrials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=3.5% |
-| Volume Pattern | 40/100 | Dry-up: 0.94 |
-| Pivot Proximity | 90/100 | -0.2% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 70/100 | RS Percentile: 61, Weighted RS: +23.3% |
-
-**Trade Setup:**
-- Pivot: $199.84
-- Stop-loss: $190.97
-- Risk: 4.2%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 6. SN - SharkNinja
-**Quality:** 56/100 (Weak VCP) | **State:** Overextended | **Type:** VCP-adjacent
-**Price:** $239.26 | **Market Cap:** $33.7B | **Sector:** Consumer Discretionary
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
-| Contraction Quality | 0/100 | 1 contractions: T1=9.0% |
-| Volume Pattern | 20/100 | Dry-up: 2.00 |
-| Pivot Proximity | 90/100 | +2.8% from pivot (ABOVE PIVOT (within 3%)) |
-| Relative Strength | 100/100 | RS Percentile: 99, Weighted RS: +84.7% |
-
-**Trade Setup:**
-- Pivot: $232.76
-- Stop-loss: $209.62
-- Risk: 12.4%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 7. IQV - IQVIA
-**Quality:** 56/100 (Weak VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
-**Price:** $256.59 | **Market Cap:** $42.3B | **Sector:** Health Care
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 86/100 | 6/7 criteria |
-| Contraction Quality | 30/100 | 2 contractions: T1=11.3%, T2=13.2% |
-| Volume Pattern | 50/100 | Dry-up: 0.94 |
-| Pivot Proximity | 45/100 | -8.8% from pivot (DEVELOPING (8-10% below)) |
-| Relative Strength | 70/100 | RS Percentile: 63, Weighted RS: +23.7% |
-
-**Trade Setup:**
-- Pivot: $281.24
-- Stop-loss: $241.54
-- Risk: 5.9%
-- Guidance: Not actionable as VCP
-
----
-
-### 8. V - Visa Inc.
-**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $428.69 | **Market Cap:** $773.1B | **Sector:** Financials
+**Price:** $327.73 | **Market Cap:** $29.1B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 40/100 | Dry-up: 0.93 |
-| Pivot Proximity | 75/100 | -2.9% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 80/100 | RS Percentile: 81, Weighted RS: +28.1% |
+| Volume Pattern | 50/100 | Dry-up: 0.82 |
+| Pivot Proximity | 75/100 | -4.7% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 70/100 | RS Percentile: 67, Weighted RS: +26.1% |
 
 **Trade Setup:**
-- Pivot: $441.49
+- Pivot: $343.88
 - Stop-loss: N/A
 - Risk: N/A
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 9. RVTY - Revvity
-**Quality:** 56/100 (Weak VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
-**Price:** $146.60 | **Market Cap:** $16.4B | **Sector:** Health Care
+### 12. WAT - Waters Corporation
+**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $480.32 | **Market Cap:** $45.3B | **Sector:** Health Care
 
 | Component | Score | Details |
 |-----------|-------|---------|
-| Trend Template | 86/100 | 6/7 criteria |
-| Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 60/100 | Dry-up: 0.63 |
-| Pivot Proximity | 60/100 | -7.3% from pivot (APPROACHING (5-8% below)) |
-| Relative Strength | 90/100 | RS Percentile: 90, Weighted RS: +36.3% |
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=7.9% |
+| Volume Pattern | 40/100 | Dry-up: 0.86 |
+| Pivot Proximity | 75/100 | -2.4% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 80/100 | RS Percentile: 84, Weighted RS: +31.7% |
 
 **Trade Setup:**
-- Pivot: $158.22
-- Stop-loss: N/A
-- Risk: N/A
-- Guidance: Not actionable as VCP
+- Pivot: $492.17
+- Stop-loss: $448.92
+- Risk: 6.5%
+- Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 10. HAS - Hasbro
+### 13. ADP - Automatic Data Processing
 **Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $117.73 | **Market Cap:** $16.5B | **Sector:** Consumer Discretionary
+**Price:** $304.89 | **Market Cap:** $118.7B | **Sector:** Industrials
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=5.5% |
+| Volume Pattern | 40/100 | Dry-up: 0.88 |
+| Pivot Proximity | 75/100 | -3.0% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 80/100 | RS Percentile: 76, Weighted RS: +29.4% |
+
+**Trade Setup:**
+- Pivot: $314.24
+- Stop-loss: $293.86
+- Risk: 3.6%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 14. TMO - Thermo Fisher Scientific
+**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $698.45 | **Market Cap:** $245.6B | **Sector:** Health Care
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 0/100 | 1 contractions: T1=8.2% |
+| Volume Pattern | 40/100 | Dry-up: 0.90 |
+| Pivot Proximity | 75/100 | -3.9% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 80/100 | RS Percentile: 79, Weighted RS: +29.9% |
+
+**Trade Setup:**
+- Pivot: $727.05
+- Stop-loss: $660.80
+- Risk: 5.4%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 15. HAS - Hasbro
+**Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $117.90 | **Market Cap:** $16.2B | **Sector:** Consumer Discretionary
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 1 contractions: T1=13.2% |
-| Volume Pattern | 30/100 | Dry-up: 1.16 |
-| Pivot Proximity | 75/100 | -5.0% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 90/100 | RS Percentile: 91, Weighted RS: +38.4% |
+| Volume Pattern | 30/100 | Dry-up: 1.10 |
+| Pivot Proximity | 75/100 | -4.8% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 90/100 | RS Percentile: 90, Weighted RS: +40.9% |
 
 **Trade Setup:**
 - Pivot: $123.88
 - Stop-loss: $106.47
-- Risk: 9.6%
+- Risk: 9.7%
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 11. LYV - Live Nation Entertainment
-**Quality:** 56/100 (Weak VCP) | **State:** Breakout | **Type:** VCP-adjacent
-**Price:** $193.62 | **Market Cap:** $45.6B | **Sector:** Communication Services
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
-| Contraction Quality | 0/100 | 1 contractions: T1=11.1% |
-| Volume Pattern | 40/100 | Dry-up: 1.07 |
-| Pivot Proximity | 100/100 | +2.5% from pivot (BREAKOUT CONFIRMED) |
-| Relative Strength | 60/100 | RS Percentile: 55, Weighted RS: +22.5% |
-
-**Trade Setup:**
-- Pivot: $188.96
-- Stop-loss: $166.36
-- Risk: 14.1%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 12. VTRS - Viatris
+### 16. WELL - Welltower
 **Quality:** 56/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $19.61 | **Market Cap:** $22.5B | **Sector:** Health Care
+**Price:** $253.16 | **Market Cap:** $184.4B | **Sector:** Real Estate
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=8.3% |
-| Volume Pattern | 40/100 | Dry-up: 0.99 |
-| Pivot Proximity | 60/100 | -6.9% from pivot (APPROACHING (5-8% below)) |
-| Relative Strength | 90/100 | RS Percentile: 93, Weighted RS: +39.3% |
+| Contraction Quality | 0/100 | 1 contractions: T1=11.2% |
+| Volume Pattern | 40/100 | Dry-up: 0.90 |
+| Pivot Proximity | 90/100 | -0.1% from pivot (AT PIVOT (within 2%)) |
+| Relative Strength | 60/100 | RS Percentile: 55, Weighted RS: +22.5% |
 
 **Trade Setup:**
-- Pivot: $21.07
-- Stop-loss: $19.12
-- Risk: 2.5%
+- Pivot: $253.37
+- Stop-loss: $222.60
+- Risk: 12.1%
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 13. PG - Procter & Gamble
+### 17. NDSN - Nordson Corporation
 **Quality:** 55/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $172.72 | **Market Cap:** $400.3B | **Sector:** Consumer Staples
+**Price:** $325.60 | **Market Cap:** $17.8B | **Sector:** Industrials
+
+| Component | Score | Details |
+|-----------|-------|---------|
+| Trend Template | 100/100 | 7/7 criteria |
+| Contraction Quality | 30/100 | 2 contractions: T1=9.5%, T2=5.8% |
+| Volume Pattern | 20/100 | Dry-up: 1.13 |
+| Pivot Proximity | 75/100 | -3.7% from pivot (NEAR PIVOT (2-5% below)) |
+| Relative Strength | 50/100 | RS Percentile: 44, Weighted RS: +19.2% |
+
+**Trade Setup:**
+- Pivot: $338.18
+- Stop-loss: $315.49
+- Risk: 3.1%
+- Guidance: Monitor only - pattern needs more development
+
+---
+
+### 18. PG - Procter & Gamble
+**Quality:** 55/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
+**Price:** $172.78 | **Market Cap:** $398.4B | **Sector:** Consumer Staples
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
 | Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 50/100 | Dry-up: 0.88 |
+| Volume Pattern | 50/100 | Dry-up: 0.85 |
 | Pivot Proximity | 75/100 | -3.1% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 60/100 | RS Percentile: 53, Weighted RS: +22.2% |
+| Relative Strength | 60/100 | RS Percentile: 53, Weighted RS: +21.6% |
 
 **Trade Setup:**
 - Pivot: $178.24
@@ -312,142 +412,42 @@ No actionable pre-breakout candidates found.
 
 ---
 
-### 14. PANW - Palo Alto Networks
+### 19. ANET - Arista Networks
 **Quality:** 55/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $430.13 | **Market Cap:** $353.1B | **Sector:** Information Technology
+**Price:** $204.11 | **Market Cap:** $240.6B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
-| Trend Template | 90/100 | 7/7 criteria (raw 100, ext -10) |
+| Trend Template | 95/100 | 7/7 criteria (raw 100, ext -5) |
 | Contraction Quality | 0/100 | 1 contractions: T1=22.6% |
-| Volume Pattern | 20/100 | Dry-up: 1.33 |
-| Pivot Proximity | 90/100 | -0.5% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 100/100 | RS Percentile: 99, Weighted RS: +75.7% |
+| Volume Pattern | 50/100 | Dry-up: 0.92 |
+| Pivot Proximity | 60/100 | -6.1% from pivot (APPROACHING (5-8% below)) |
+| Relative Strength | 80/100 | RS Percentile: 81, Weighted RS: +30.7% |
 
 **Trade Setup:**
-- Pivot: $432.33
-- Stop-loss: $331.40
-- Risk: 22.9%
+- Pivot: $217.41
+- Stop-loss: $166.57
+- Risk: 18.4%
 - Guidance: Monitor only - pattern needs more development
 
 ---
 
-### 15. CDW - CDW Corporation
-**Quality:** 55/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $166.60 | **Market Cap:** $20.8B | **Sector:** Information Technology
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=9.3% |
-| Volume Pattern | 40/100 | Dry-up: 0.87 |
-| Pivot Proximity | 75/100 | -4.5% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 70/100 | RS Percentile: 62, Weighted RS: +23.4% |
-
-**Trade Setup:**
-- Pivot: $174.46
-- Stop-loss: $156.70
-- Risk: 5.9%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 16. MA - Mastercard
-**Quality:** 55/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $656.65 | **Market Cap:** $571.9B | **Sector:** Financials
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 40/100 | Dry-up: 0.89 |
-| Pivot Proximity | 75/100 | -3.7% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 70/100 | RS Percentile: 66, Weighted RS: +25.2% |
-
-**Trade Setup:**
-- Pivot: $682.16
-- Stop-loss: N/A
-- Risk: N/A
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 17. OKTA - Okta, Inc.
-**Quality:** 54/100 (Weak VCP) ★ → No VCP | **State:** Damaged | **Type:** Damaged
-**Price:** $196.33 | **Market Cap:** $34.3B | **Sector:** Information Technology
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 86/100 | 6/7 criteria |
-| Contraction Quality | 30/100 | 2 contractions: T1=21.9%, T2=28.2% |
-| Volume Pattern | 30/100 | Dry-up: 1.19 |
-| Pivot Proximity | 30/100 | -14.2% from pivot (EARLY (10-15% below)) |
-| Relative Strength | 100/100 | RS Percentile: 98, Weighted RS: +71.7% |
-
-**Trade Setup:**
-- Pivot: $228.72
-- Stop-loss: $162.54
-- Risk: 17.2%
-- Guidance: Not actionable as VCP
-
----
-
-### 18. ADP - Automatic Data Processing
+### 20. CDW - CDW Corporation
 **Quality:** 54/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $308.40 | **Market Cap:** $121.8B | **Sector:** Industrials
+**Price:** $173.81 | **Market Cap:** $21.2B | **Sector:** Information Technology
 
 | Component | Score | Details |
 |-----------|-------|---------|
 | Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=5.5% |
-| Volume Pattern | 20/100 | Dry-up: 1.03 |
-| Pivot Proximity | 90/100 | -1.9% from pivot (AT PIVOT (within 2%)) |
-| Relative Strength | 80/100 | RS Percentile: 84, Weighted RS: +30.1% |
+| Contraction Quality | 0/100 | 1 contractions: T1=12.6% |
+| Volume Pattern | 40/100 | Dry-up: 0.83 |
+| Pivot Proximity | 60/100 | -8.0% from pivot (APPROACHING (5-8% below)) |
+| Relative Strength | 80/100 | RS Percentile: 83, Weighted RS: +31.6% |
 
 **Trade Setup:**
-- Pivot: $314.24
-- Stop-loss: $293.86
-- Risk: 4.7%
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 19. EW - Edwards Lifesciences
-**Quality:** 54/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $105.50 | **Market Cap:** $60.7B | **Sector:** Health Care
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 0 contractions:  |
-| Volume Pattern | 30/100 | Dry-up: 0.93 |
-| Pivot Proximity | 75/100 | -3.2% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 80/100 | RS Percentile: 77, Weighted RS: +27.0% |
-
-**Trade Setup:**
-- Pivot: $108.94
-- Stop-loss: N/A
-- Risk: N/A
-- Guidance: Monitor only - pattern needs more development
-
----
-
-### 20. ABNB - Airbnb
-**Quality:** 54/100 (Weak VCP) | **State:** Pre-breakout | **Type:** VCP-adjacent
-**Price:** $185.78 | **Market Cap:** $109.2B | **Sector:** Consumer Discretionary
-
-| Component | Score | Details |
-|-----------|-------|---------|
-| Trend Template | 100/100 | 7/7 criteria |
-| Contraction Quality | 0/100 | 1 contractions: T1=23.0% |
-| Volume Pattern | 20/100 | Dry-up: 1.08 |
-| Pivot Proximity | 75/100 | -4.0% from pivot (NEAR PIVOT (2-5% below)) |
-| Relative Strength | 90/100 | RS Percentile: 87, Weighted RS: +31.9% |
-
-**Trade Setup:**
-- Pivot: $193.45
-- Stop-loss: $147.51
-- Risk: 20.6%
+- Pivot: $188.86
+- Stop-loss: $163.35
+- Risk: 6.0%
 - Guidance: Monitor only - pattern needs more development
 
 ---
@@ -455,12 +455,12 @@ No actionable pre-breakout candidates found.
 ---
 
 ## Summary Statistics
-- **Total VCP Candidates:** 137
+- **Total VCP Candidates:** 132
 - **Textbook VCP:** 0
 - **Strong VCP:** 0
 - **Good VCP:** 0
-- **Developing VCP:** 2
-- **Weak / No VCP:** 135
+- **Developing VCP:** 6
+- **Weak / No VCP:** 126
 
 *Counts are based on final rating (after state caps).*
 
@@ -469,20 +469,19 @@ No actionable pre-breakout candidates found.
 | Sector | Count |
 |--------|-------|
 | Health Care | 32 |
-| Industrials | 21 |
-| Financials | 20 |
-| Information Technology | 17 |
+| Information Technology | 23 |
+| Financials | 19 |
+| Industrials | 16 |
 | Consumer Staples | 15 |
-| Consumer Discretionary | 12 |
-| Real Estate | 8 |
+| Real Estate | 10 |
+| Consumer Discretionary | 9 |
 | Communication Services | 5 |
-| Materials | 3 |
 | Energy | 2 |
-| Utilities | 2 |
+| Utilities | 1 |
 
 ### API Usage
-- **API Calls Made:** 356
-- **Cache Entries:** 356
+- **API Calls Made:** 341
+- **Cache Entries:** 341
 
 ---
 
