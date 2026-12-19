@@ -1,7 +1,7 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-18 02:32:10
-**S&P 500:** $7196.60
+**Generated:** 2026-12-19 02:22:15
+**S&P 500:** $7301.33
 **QQQ:** $667.39
 
 ---
@@ -23,7 +23,7 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | RALLY_ATTEMPT | $7196.60 | $7818.93 | -8.0% | 2026-12-15 ($6893.46) |
+| S&P 500 | RALLY_ATTEMPT | $7301.33 | $7818.93 | -6.6% | 2026-12-15 ($6893.46) |
 | NASDAQ/QQQ | RALLY_ATTEMPT | $667.39 | $759.66 | -12.2% | 2026-12-15 ($626.53) |
 
 ---
@@ -34,7 +34,7 @@
 
 - **Swing Low:** 2026-12-15 ($6893.46, -11.1% decline)
 - **Rally Day 1:** 2026-12-16
-- **Current Day Count:** 2
+- **Current Day Count:** 3
 
 ### NASDAQ/QQQ
 
@@ -46,10 +46,10 @@
 
 ## Post-FTD Health
 
-- **Power Trend:** No (0/3 conditions)
-  - 21 EMA: $7208.45 (< 50 SMA: $7448.30)
+- **Power Trend:** No (1/3 conditions)
+  - 21 EMA: $7216.88 (< 50 SMA: $7439.02)
   - 50 SMA Rising: No
-  - Price above 21 EMA: No
+  - Price above 21 EMA: Yes
 
 ---
 

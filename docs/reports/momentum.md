@@ -1,6 +1,6 @@
 # Stockbee Momentum Burst Report
 
-Generated at: 2026-12-18 02:34:46
+Generated at: 2026-12-19 02:24:49
 Market gate: `neutral`
 Input mode: `symbols`
 
@@ -8,15 +8,15 @@ Input mode: `symbols`
 
 - Symbols processed: 503
 - Non-rejected candidates: 50
-- Rejected candidates: 203
+- Rejected candidates: 208
 
 | State | Count |
 |---|---:|
-| ACTIONABLE_DAY1 | 10 |
-| MANUAL_REVIEW | 84 |
+| ACTIONABLE_DAY1 | 11 |
+| MANUAL_REVIEW | 74 |
 | MANUAL_REVIEW_ONLY | 0 |
-| WATCH_ONLY | 206 |
-| REJECTED | 203 |
+| WATCH_ONLY | 210 |
+| REJECTED | 208 |
 
 ## Candidates
 
@@ -64,7 +64,7 @@ Input mode: `symbols`
 - State: `ACTIONABLE_DAY1`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, range_expansion, 9m_volume)
 - Price: close 279.92, day gain 5.23%, dollar gain 8.83
-- Volume: 36,221,400 (1.05x previous day, 0.97x 20d avg)
+- Volume: 36,449,200 (1.06x previous day, 0.97x 20d avg)
 - Close location: 90.64%
 - Base: 10 days, width 13.23%
 - Entry / stop reference: 279.92 / 270.91 (3.22% risk to stop)
@@ -94,6 +94,19 @@ Input mode: `symbols`
 - Close location: 84.33%
 - Base: 20 days, width 11.72%
 - Entry / stop reference: 103.61 / 101.08 (2.44% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Send to technical-analyst, then position-sizer if chart review passes.
+
+### GOOG — A- / 81
+
+- State: `ACTIONABLE_DAY1`
+- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, range_expansion, 9m_volume)
+- Price: close 275.29, day gain 5.09%, dollar gain 8.27
+- Volume: 28,579,000 (1.39x previous day, 1.17x 20d avg)
+- Close location: 87.47%
+- Base: 10 days, width 13.17%
+- Entry / stop reference: 275.29 / 266.91 (3.04% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Send to technical-analyst, then position-sizer if chart review passes.
@@ -155,7 +168,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, 9m_volume)
 - Price: close 439.2, day gain 4.0%, dollar gain 7.91
-- Volume: 35,551,100 (1.14x previous day, 1.28x 20d avg)
+- Volume: 35,646,300 (1.14x previous day, 1.28x 20d avg)
 - Close location: 75.02%
 - Base: 11 days, width 14.1%
 - Entry / stop reference: 439.2 / 430.91 (1.89% risk to stop)
@@ -168,7 +181,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, 9m_volume)
 - Price: close 125.22, day gain 4.22%, dollar gain 3.22
-- Volume: 45,189,800 (1.53x previous day, 1.73x 20d avg)
+- Volume: 45,222,500 (1.53x previous day, 1.73x 20d avg)
 - Close location: 84.41%
 - Base: 9 days, width 14.38%
 - Entry / stop reference: 125.22 / 120.24 (3.98% risk to stop)
@@ -215,25 +228,12 @@ Input mode: `symbols`
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### GEHC — B / 77
-
-- State: `MANUAL_REVIEW`
-- Trigger: `range_expansion` (dollar_breakout, range_expansion)
-- Price: close 77.18, day gain 1.66%, dollar gain 1.82
-- Volume: 3,273,100 (1.2x previous day, 1.07x 20d avg)
-- Close location: 73.61%
-- Base: 20 days, width 12.54%
-- Entry / stop reference: 77.18 / 75.06 (2.75% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
-
 ### KLAC — B / 77
 
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, 9m_volume)
 - Price: close 151.3, day gain 7.37%, dollar gain 2.83
-- Volume: 12,329,700 (1.15x previous day, 1.01x 20d avg)
+- Volume: 12,341,500 (1.15x previous day, 1.01x 20d avg)
 - Close location: 91.08%
 - Base: 9 days, width 11.09%
 - Entry / stop reference: 151.3 / 146.81 (2.97% risk to stop)
@@ -251,19 +251,6 @@ Input mode: `symbols`
 - Base: 20 days, width 10.14%
 - Entry / stop reference: 34.1 / 32.34 (5.16% risk to stop)
 - Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
-
-### Q — B / 77
-
-- State: `MANUAL_REVIEW`
-- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
-- Price: close 110.11, day gain 7.2%, dollar gain 4.09
-- Volume: 1,800,700 (1.37x previous day, 0.91x 20d avg)
-- Close location: 87.58%
-- Base: 7 days, width 10.1%
-- Entry / stop reference: 110.11 / 106.02 (3.71% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
@@ -289,19 +276,6 @@ Input mode: `symbols`
 - Close location: 87.91%
 - Base: 20 days, width 5.42%
 - Entry / stop reference: 97.54 / 95.94 (1.64% risk to stop)
-- Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
-
-### ABBV — B / 75
-
-- State: `MANUAL_REVIEW`
-- Trigger: `range_expansion` (dollar_breakout, range_expansion)
-- Price: close 284.5, day gain 1.42%, dollar gain 7.2
-- Volume: 8,728,900 (1.4x previous day, 1.47x 20d avg)
-- Close location: 74.91%
-- Base: 20 days, width 8.66%
-- Entry / stop reference: 284.5 / 275.78 (3.07% risk to stop)
 - Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
@@ -337,7 +311,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
 - Price: close 326.57, day gain 7.11%, dollar gain 6.56
-- Volume: 8,391,300 (1.03x previous day, 1.07x 20d avg)
+- Volume: 8,418,100 (1.04x previous day, 1.07x 20d avg)
 - Close location: 90.35%
 - Base: 9 days, width 12.5%
 - Entry / stop reference: 326.57 / 317.77 (2.69% risk to stop)
@@ -402,7 +376,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 76.95, day gain 3.65%, dollar gain 1.52
-- Volume: 21,685,900 (0.93x previous day, 1.7x 20d avg)
+- Volume: 21,703,600 (0.93x previous day, 1.7x 20d avg)
 - Close location: 94.12%
 - Base: 10 days, width 13.12%
 - Entry / stop reference: 76.95 / 75.03 (2.5% risk to stop)
@@ -415,7 +389,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 259.43, day gain 3.65%, dollar gain 4.63
-- Volume: 47,497,400 (0.96x previous day, 1.1x 20d avg)
+- Volume: 47,635,400 (0.96x previous day, 1.1x 20d avg)
 - Close location: 86.47%
 - Base: 18 days, width 12.4%
 - Entry / stop reference: 259.43 / 253.87 (2.14% risk to stop)
@@ -485,32 +459,6 @@ Input mode: `symbols`
 - Base: 20 days, width 7.17%
 - Entry / stop reference: 108.92 / 106.88 (1.87% risk to stop)
 - Soft failure tags: none
-- Reject reasons: none
-- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
-
-### GEV — B / 74
-
-- State: `MANUAL_REVIEW`
-- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
-- Price: close 767.07, day gain 8.63%, dollar gain 30.07
-- Volume: 3,941,600 (1.31x previous day, 1.03x 20d avg)
-- Close location: 92.15%
-- Base: 7 days, width 9.36%
-- Entry / stop reference: 767.07 / 737.0 (3.92% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
-- Reject reasons: none
-- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
-
-### HONA — B / 74
-
-- State: `MANUAL_REVIEW`
-- Trigger: `range_expansion` (dollar_breakout, range_expansion)
-- Price: close 166.48, day gain 2.06%, dollar gain 4.28
-- Volume: 4,097,500 (1.47x previous day, 1.17x 20d avg)
-- Close location: 84.45%
-- Base: 13 days, width 10.49%
-- Entry / stop reference: 166.48 / 160.56 (3.56% risk to stop)
-- Soft failure tags: recent_4pct_breakdown
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
@@ -618,16 +566,16 @@ Input mode: `symbols`
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### GOOG — B / 73
+### KEYS — B / 73
 
 - State: `MANUAL_REVIEW`
-- Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
-- Price: close 261.96, day gain 1.17%, dollar gain 2.08
-- Volume: 20,606,400 (1.03x previous day, 0.84x 20d avg)
-- Close location: 87.71%
-- Base: 10 days, width 14.42%
-- Entry / stop reference: 261.96 / 255.82 (2.34% risk to stop)
-- Soft failure tags: none
+- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
+- Price: close 330.58, day gain 5.01%, dollar gain 5.58
+- Volume: 1,821,700 (1.27x previous day, 1.07x 20d avg)
+- Close location: 77.08%
+- Base: 14 days, width 14.3%
+- Entry / stop reference: 330.58 / 323.23 (2.22% risk to stop)
+- Soft failure tags: recent_4pct_breakdown
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
@@ -657,15 +605,67 @@ Input mode: `symbols`
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
 
-### VRT — B / 73
+### WDAY — B / 73
+
+- State: `MANUAL_REVIEW`
+- Trigger: `range_expansion` (dollar_breakout, range_expansion)
+- Price: close 162.49, day gain 1.36%, dollar gain 2.28
+- Volume: 3,029,000 (1.46x previous day, 1.28x 20d avg)
+- Close location: 96.33%
+- Base: 13 days, width 14.35%
+- Entry / stop reference: 162.49 / 155.67 (4.2% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### WM — B / 73
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 235.2, day gain 0.38%, dollar gain 3.2
+- Volume: 2,648,600 (0.88x previous day, 1.38x 20d avg)
+- Close location: 85.08%
+- Base: 20 days, width 7.66%
+- Entry / stop reference: 235.2 / 231.95 (1.38% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### ZBRA — B / 73
 
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
-- Price: close 181.13, day gain 7.67%, dollar gain 5.68
-- Volume: 6,859,800 (1.44x previous day, 1.13x 20d avg)
-- Close location: 88.44%
-- Base: 3 days, width 7.67%
-- Entry / stop reference: 181.13 / 174.78 (3.51% risk to stop)
+- Price: close 323.18, day gain 4.03%, dollar gain 7.83
+- Volume: 567,700 (1.37x previous day, 1.36x 20d avg)
+- Close location: 94.4%
+- Base: 20 days, width 12.01%
+- Entry / stop reference: 323.18 / 314.92 (2.56% risk to stop)
 - Soft failure tags: recent_4pct_breakdown
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### AEE — B / 72
+
+- State: `MANUAL_REVIEW`
+- Trigger: `dollar_breakout` (dollar_breakout)
+- Price: close 106.76, day gain 1.85%, dollar gain 2.2
+- Volume: 3,176,200 (1.18x previous day, 1.35x 20d avg)
+- Close location: 98.25%
+- Base: 20 days, width 10.66%
+- Entry / stop reference: 106.76 / 104.52 (2.1% risk to stop)
+- Soft failure tags: none
+- Reject reasons: none
+- Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
+
+### AVGO — B / 72
+
+- State: `MANUAL_REVIEW`
+- Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout, 9m_volume)
+- Price: close 389.05, day gain 7.87%, dollar gain 19.14
+- Volume: 42,654,100 (1.13x previous day, 1.28x 20d avg)
+- Close location: 97.27%
+- Base: 4 days, width 10.82%
+- Entry / stop reference: 389.05 / 368.0 (5.41% risk to stop)
+- Soft failure tags: none
 - Reject reasons: none
 - Downstream action: Manual chart review only; consider reduced risk if upgraded by chart quality.
