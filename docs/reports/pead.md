@@ -1,5 +1,5 @@
 # PEAD Screener Report - Post-Earnings Announcement Drift
-**Generated:** 2026-12-14 04:53:17
+**Generated:** 2026-12-20 18:11:48
 **Mode:** A (FMP Earnings Calendar)
 **Lookback:** 14 days
 **Watch Window:** 5 weeks
@@ -10,10 +10,10 @@
 
 | Stage | Count |
 |-------|-------|
-| Total Screened | 3 |
+| Total Screened | 1 |
 | BREAKOUT | 0 |
 | SIGNAL_READY | 1 |
-| MONITORING | 2 |
+| MONITORING | 0 |
 | EXPIRED | 0 |
 | Timing unknown | 0 of 4 |
 
@@ -29,22 +29,22 @@ No stocks in this stage.
 ## SIGNAL_READY (1 stock)
 *Red candle pullback identified, awaiting breakout*
 
-### 1. DOCU [DEVELOPING]
-**Price:** $81.94 | **Earnings:** 2026-12-03 (amc) | **Gap:** +14.3% | **Weeks Since:** 1
-**PEAD Score:** 66.0/100 (Developing)
+### 1. ADBE [DEVELOPING]
+**Price:** $205.09 | **Earnings:** 2026-12-09 (amc) | **Gap:** -5.0% | **Weeks Since:** 1
+**PEAD Score:** 55.5/100 (Developing)
 
 | Component | Score | Weight | Weighted |
 |-----------|-------|--------|----------|
-| Setup Quality | 90 | 30% | 27.0 |
+| Setup Quality | 55 | 30% | 16.5 |
 | Breakout Strength | 0 | 25% | 0.0 |
 | Liquidity | 100 | 25% | 25.0 |
 | Risk/Reward | 70 | 20% | 14.0 |
 
-**Red Candle:** Week of 2026-12-07 | High: $93.19 | Low: $81.77
+**Red Candle:** Week of 2026-12-14 | High: $213.07 | Low: $194.89
 
 **Trade Setup:**
-- Trigger: Close above $93.19 on green weekly candle
-- Stop (if triggered): $81.77
+- Trigger: Close above $213.07 on green weekly candle
+- Stop (if triggered): $194.89
 - Action: Set alert at red candle high
 - Guidance: Watchlist, wait for cleaner breakout
 
@@ -52,46 +52,10 @@ No stocks in this stage.
 
 ---
 
-## MONITORING (2 stocks)
+## MONITORING (0 stocks)
 *Post-earnings gap-up, no red candle yet*
 
-### 1. ADBE 
-**Price:** $207.89 | **Earnings:** 2026-12-09 (amc) | **Gap:** -5.0% | **Weeks Since:** 0
-**PEAD Score:** 40.5/100 (Weak)
-
-| Component | Score | Weight | Weighted |
-|-----------|-------|--------|----------|
-| Setup Quality | 35 | 30% | 10.5 |
-| Breakout Strength | 0 | 25% | 0.0 |
-| Liquidity | 100 | 25% | 25.0 |
-| Risk/Reward | 25 | 20% | 5.0 |
-
-**Red Candle:** Not yet formed
-
-**Trade Setup:**
-- Action: Monitor for red candle formation
-- Guidance: Not actionable
-
----
-
-### 2. NIO 
-**Price:** $2.63 | **Earnings:** 2026-12-01 (bmo) | **Gap:** -4.5% | **Weeks Since:** 1
-**PEAD Score:** 25.5/100 (Weak)
-
-| Component | Score | Weight | Weighted |
-|-----------|-------|--------|----------|
-| Setup Quality | 35 | 30% | 10.5 |
-| Breakout Strength | 0 | 25% | 0.0 |
-| Liquidity | 40 | 25% | 10.0 |
-| Risk/Reward | 25 | 20% | 5.0 |
-
-**Red Candle:** Not yet formed
-
-**Trade Setup:**
-- Action: Monitor for red candle formation
-- Guidance: Not actionable
-
----
+No stocks in this stage.
 
 ---
 
