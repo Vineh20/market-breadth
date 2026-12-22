@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-19 02:22:15
-**S&P 500:** $7301.33
-**QQQ:** $667.39
+**Generated:** 2026-12-22 04:01:06
+**S&P 500:** $7349.16
+**QQQ:** $677.99
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Current State** | 🟡 **Rally Attempt (Day 1-3)** |
+| **Current State** | 🟡 **FTD Window (Day 4-10)** |
 | **Quality Score** | **0/100** |
 | **Signal** | No FTD |
 | **Exposure Guidance** | 0-25% |
@@ -23,8 +23,8 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | RALLY_ATTEMPT | $7301.33 | $7818.93 | -6.6% | 2026-12-15 ($6893.46) |
-| NASDAQ/QQQ | RALLY_ATTEMPT | $667.39 | $759.66 | -12.2% | 2026-12-15 ($626.53) |
+| S&P 500 | FTD_WINDOW | $7349.16 | $7818.93 | -6.0% | 2026-12-15 ($6893.46) |
+| NASDAQ/QQQ | FTD_WINDOW | $677.99 | $758.34 | -10.6% | 2026-12-15 ($625.44) |
 
 ---
 
@@ -34,20 +34,20 @@
 
 - **Swing Low:** 2026-12-15 ($6893.46, -11.1% decline)
 - **Rally Day 1:** 2026-12-16
-- **Current Day Count:** 3
+- **Current Day Count:** 4
 
 ### NASDAQ/QQQ
 
-- **Swing Low:** 2026-12-15 ($626.53, -13.7% decline)
+- **Swing Low:** 2026-12-15 ($625.44, -13.7% decline)
 - **Rally Day 1:** 2026-12-16
-- **Current Day Count:** 2
+- **Current Day Count:** 4
 
 ---
 
 ## Post-FTD Health
 
 - **Power Trend:** No (1/3 conditions)
-  - 21 EMA: $7216.88 (< 50 SMA: $7439.02)
+  - 21 EMA: $7228.89 (< 50 SMA: $7429.77)
   - 50 SMA Rising: No
   - Price above 21 EMA: Yes
 
@@ -57,10 +57,10 @@
 
 **Recommended Exposure:** 0-25%
 
-- Rally attempt in progress (Day 1-3)
-- Too early to act - wait for Day 4+
-- Prepare watchlists, research leaders
-- Monitor for rally failure (close below swing low)
+- WATCH MODE: FTD window is open (Day 4-10)
+- Prepare buy lists of leading stocks in bases
+- Do not buy ahead of FTD confirmation
+- Monitor daily for qualifying FTD day
 
 ---
 
@@ -71,8 +71,8 @@
 - Lookback High: $7818.93
 
 **NASDAQ/QQQ:**
-- Swing Low: $626.53 (2026-12-15)
-- Lookback High: $759.66
+- Swing Low: $625.44 (2026-12-15)
+- Lookback High: $758.34
 
 ---
 
