@@ -1,6 +1,6 @@
 # Stockbee Momentum Burst Report
 
-Generated at: 2026-12-22 04:03:41
+Generated at: 2026-12-23 03:29:27
 Market gate: `neutral`
 Input mode: `symbols`
 
@@ -51,7 +51,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 242.61, day gain -0.06%, dollar gain 0.99
-- Volume: 2,006,800 (0.78x previous day, 1.44x 20d avg)
+- Volume: 2,044,200 (0.79x previous day, 1.47x 20d avg)
 - Close location: 82.14%
 - Base: 20 days, width 7.41%
 - Entry / stop reference: 242.61 / 239.62 (1.23% risk to stop)
@@ -64,7 +64,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `4pct_breakout` (4pct_breakout, dollar_breakout)
 - Price: close 148.9, day gain 6.46%, dollar gain 2.41
-- Volume: 8,877,600 (1.22x previous day, 1.82x 20d avg)
+- Volume: 8,887,800 (1.22x previous day, 1.83x 20d avg)
 - Close location: 79.82%
 - Base: 16 days, width 13.78%
 - Entry / stop reference: 148.9 / 144.51 (2.95% risk to stop)
@@ -116,7 +116,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 440.11, day gain 1.59%, dollar gain 4.73
-- Volume: 1,569,600 (0.58x previous day, 1.03x 20d avg)
+- Volume: 1,657,800 (0.62x previous day, 1.09x 20d avg)
 - Close location: 91.9%
 - Base: 20 days, width 14.21%
 - Entry / stop reference: 440.11 / 433.19 (1.57% risk to stop)
@@ -155,7 +155,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 33.43, day gain 3.47%, dollar gain 1.13
-- Volume: 18,011,200 (0.6x previous day, 1.23x 20d avg)
+- Volume: 18,619,800 (0.62x previous day, 1.27x 20d avg)
 - Close location: 84.33%
 - Base: 10 days, width 14.21%
 - Entry / stop reference: 33.43 / 32.3 (3.38% risk to stop)
@@ -181,7 +181,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 205.41, day gain 1.84%, dollar gain 3.49
-- Volume: 3,566,100 (0.41x previous day, 0.83x 20d avg)
+- Volume: 3,577,700 (0.41x previous day, 0.83x 20d avg)
 - Close location: 82.6%
 - Base: 20 days, width 10.01%
 - Entry / stop reference: 205.41 / 201.09 (2.1% risk to stop)
@@ -194,7 +194,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 269.62, day gain 1.98%, dollar gain 1.76
-- Volume: 41,440,100 (0.46x previous day, 0.91x 20d avg)
+- Volume: 42,072,900 (0.47x previous day, 0.93x 20d avg)
 - Close location: 81.7%
 - Base: 20 days, width 11.74%
 - Entry / stop reference: 269.62 / 267.03 (0.96% risk to stop)
@@ -233,7 +233,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 313.81, day gain 0.49%, dollar gain 1.29
-- Volume: 1,373,500 (0.36x previous day, 0.65x 20d avg)
+- Volume: 1,599,900 (0.42x previous day, 0.76x 20d avg)
 - Close location: 84.31%
 - Base: 20 days, width 7.49%
 - Entry / stop reference: 313.81 / 311.5 (0.74% risk to stop)
@@ -376,7 +376,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 96.11, day gain 1.62%, dollar gain 1.3
-- Volume: 1,956,900 (0.49x previous day, 0.76x 20d avg)
+- Volume: 1,972,300 (0.5x previous day, 0.77x 20d avg)
 - Close location: 83.62%
 - Base: 20 days, width 13.6%
 - Entry / stop reference: 96.11 / 94.63 (1.54% risk to stop)
@@ -532,7 +532,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 348.73, day gain 0.42%, dollar gain 1.73
-- Volume: 5,722,800 (0.66x previous day, 0.8x 20d avg)
+- Volume: 5,846,100 (0.68x previous day, 0.82x 20d avg)
 - Close location: 98.97%
 - Base: 18 days, width 12.93%
 - Entry / stop reference: 348.73 / 341.02 (2.21% risk to stop)
@@ -545,7 +545,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 342.01, day gain 1.26%, dollar gain 5.81
-- Volume: 38,697,300 (0.26x previous day, 0.78x 20d avg)
+- Volume: 39,083,800 (0.27x previous day, 0.79x 20d avg)
 - Close location: 91.2%
 - Base: 20 days, width 10.75%
 - Entry / stop reference: 342.01 / 336.0 (1.76% risk to stop)
@@ -558,7 +558,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout, 9m_volume)
 - Price: close 55.75, day gain 1.4%, dollar gain 1.2
-- Volume: 14,480,000 (0.54x previous day, 0.91x 20d avg)
+- Volume: 15,387,300 (0.57x previous day, 0.97x 20d avg)
 - Close location: 83.92%
 - Base: 5 days, width 5.95%
 - Entry / stop reference: 55.75 / 54.55 (2.15% risk to stop)
@@ -571,7 +571,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 115.61, day gain 1.71%, dollar gain 1.53
-- Volume: 3,995,100 (0.24x previous day, 0.83x 20d avg)
+- Volume: 4,011,600 (0.24x previous day, 0.83x 20d avg)
 - Close location: 80.5%
 - Base: 10 days, width 14.02%
 - Entry / stop reference: 115.61 / 114.0 (1.39% risk to stop)
@@ -597,7 +597,7 @@ Input mode: `symbols`
 - State: `WATCH_ONLY`
 - Trigger: `dollar_breakout` (dollar_breakout)
 - Price: close 175.56, day gain 2.27%, dollar gain 4.24
-- Volume: 2,908,900 (0.49x previous day, 0.6x 20d avg)
+- Volume: 3,106,000 (0.52x previous day, 0.64x 20d avg)
 - Close location: 83.52%
 - Base: 19 days, width 14.44%
 - Entry / stop reference: 175.56 / 171.0 (2.6% risk to stop)
