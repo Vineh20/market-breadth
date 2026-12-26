@@ -1,6 +1,6 @@
 # Stockbee Momentum Burst Report
 
-Generated at: 2026-12-25 03:18:50
+Generated at: 2026-12-26 03:13:35
 Market gate: `neutral`
 Input mode: `symbols`
 
