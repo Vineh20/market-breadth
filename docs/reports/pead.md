@@ -1,5 +1,5 @@
 # PEAD Screener Report - Post-Earnings Announcement Drift
-**Generated:** 2026-12-20 18:11:48
+**Generated:** 2026-12-27 18:45:06
 **Mode:** A (FMP Earnings Calendar)
 **Lookback:** 14 days
 **Watch Window:** 5 weeks
@@ -10,12 +10,12 @@
 
 | Stage | Count |
 |-------|-------|
-| Total Screened | 1 |
+| Total Screened | 0 |
 | BREAKOUT | 0 |
-| SIGNAL_READY | 1 |
+| SIGNAL_READY | 0 |
 | MONITORING | 0 |
 | EXPIRED | 0 |
-| Timing unknown | 0 of 4 |
+| Timing unknown | 0 of 2 |
 
 ---
 
@@ -26,29 +26,10 @@ No stocks in this stage.
 
 ---
 
-## SIGNAL_READY (1 stock)
+## SIGNAL_READY (0 stocks)
 *Red candle pullback identified, awaiting breakout*
 
-### 1. ADBE [DEVELOPING]
-**Price:** $205.09 | **Earnings:** 2026-12-09 (amc) | **Gap:** -5.0% | **Weeks Since:** 1
-**PEAD Score:** 55.5/100 (Developing)
-
-| Component | Score | Weight | Weighted |
-|-----------|-------|--------|----------|
-| Setup Quality | 55 | 30% | 16.5 |
-| Breakout Strength | 0 | 25% | 0.0 |
-| Liquidity | 100 | 25% | 25.0 |
-| Risk/Reward | 70 | 20% | 14.0 |
-
-**Red Candle:** Week of 2026-12-14 | High: $213.07 | Low: $194.89
-
-**Trade Setup:**
-- Trigger: Close above $213.07 on green weekly candle
-- Stop (if triggered): $194.89
-- Action: Set alert at red candle high
-- Guidance: Watchlist, wait for cleaner breakout
-
----
+No stocks in this stage.
 
 ---
 
@@ -67,9 +48,9 @@ No stocks in this stage.
 ---
 
 ## API Usage
-- **API Calls Made:** 9
-- **Budget Remaining:** 191
-- **Cache Entries:** 9
+- **API Calls Made:** 5
+- **Budget Remaining:** 195
+- **Cache Entries:** 5
 
 ---
 
