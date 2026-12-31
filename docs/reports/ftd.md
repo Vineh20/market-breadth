@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-30 03:37:29
-**S&P 500:** $7393.40
-**QQQ:** $674.72
+**Generated:** 2026-12-31 03:47:01
+**S&P 500:** $7331.44
+**QQQ:** $669.63
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Current State** | 🟡 **FTD Window (Day 4-10)** |
+| **Current State** | 🔴 **Correction** |
 | **Quality Score** | **0/100** |
 | **Signal** | No FTD |
 | **Exposure Guidance** | 0-25% |
@@ -23,25 +23,15 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | CORRECTION | $7393.40 | $7818.93 | -5.4% | 2026-12-29 ($7393.40) |
-| NASDAQ/QQQ | FTD_WINDOW | $674.72 | $758.34 | -11.0% | 2026-12-22 ($669.19) |
-
----
-
-## Rally Attempt Details
-
-### NASDAQ/QQQ
-
-- **Swing Low:** 2026-12-22 ($669.19, -7.6% decline)
-- **Rally Day 1:** 2026-12-23
-- **Current Day Count:** 4
+| S&P 500 | CORRECTION | $7331.44 | $7818.93 | -6.2% | 2026-12-30 ($7331.44) |
+| NASDAQ/QQQ | CORRECTION | $669.63 | $758.34 | -11.7% | 2026-12-30 ($669.63) |
 
 ---
 
 ## Post-FTD Health
 
 - **Power Trend:** No (1/3 conditions)
-  - 21 EMA: $7290.45 (< 50 SMA: $7393.87)
+  - 21 EMA: $7294.15 (< 50 SMA: $7386.68)
   - 50 SMA Rising: No
   - Price above 21 EMA: Yes
 
@@ -51,21 +41,21 @@
 
 **Recommended Exposure:** 0-25%
 
-- WATCH MODE: FTD window is open (Day 4-10)
-- Prepare buy lists of leading stocks in bases
-- Do not buy ahead of FTD confirmation
-- Monitor daily for qualifying FTD day
+- Market in correction, no rally attempt yet
+- Stay defensive, preserve capital
+- Build watchlists of relative strength leaders
+- Wait for first up day to start rally count
 
 ---
 
 ## Key Watch Levels
 
 **S&P 500:**
-- Swing Low: $7393.40 (2026-12-29)
+- Swing Low: $7331.44 (2026-12-30)
 - Lookback High: $7818.93
 
 **NASDAQ/QQQ:**
-- Swing Low: $669.19 (2026-12-22)
+- Swing Low: $669.63 (2026-12-30)
 - Lookback High: $758.34
 
 ---
