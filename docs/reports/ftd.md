@@ -1,8 +1,8 @@
 # FTD Detector Report
 
-**Generated:** 2026-12-31 03:47:01
-**S&P 500:** $7331.44
-**QQQ:** $669.63
+**Generated:** 2027-01-01 03:53:55
+**S&P 500:** $7265.61
+**QQQ:** $662.52
 
 ---
 
@@ -23,17 +23,17 @@
 
 | Index | State | Current | High | Correction | Swing Low |
 |-------|-------|---------|------|------------|-----------|
-| S&P 500 | CORRECTION | $7331.44 | $7818.93 | -6.2% | 2026-12-30 ($7331.44) |
-| NASDAQ/QQQ | CORRECTION | $669.63 | $758.34 | -11.7% | 2026-12-30 ($669.63) |
+| S&P 500 | CORRECTION | $7265.61 | $7811.54 | -7.0% | 2026-12-31 ($7265.61) |
+| NASDAQ/QQQ | CORRECTION | $662.52 | $756.41 | -12.4% | 2026-12-31 ($662.52) |
 
 ---
 
 ## Post-FTD Health
 
-- **Power Trend:** No (1/3 conditions)
-  - 21 EMA: $7294.15 (< 50 SMA: $7386.68)
+- **Power Trend:** No (0/3 conditions)
+  - 21 EMA: $7291.54 (< 50 SMA: $7377.74)
   - 50 SMA Rising: No
-  - Price above 21 EMA: Yes
+  - Price above 21 EMA: No
 
 ---
 
@@ -51,12 +51,12 @@
 ## Key Watch Levels
 
 **S&P 500:**
-- Swing Low: $7331.44 (2026-12-30)
-- Lookback High: $7818.93
+- Swing Low: $7265.61 (2026-12-31)
+- Lookback High: $7811.54
 
 **NASDAQ/QQQ:**
-- Swing Low: $669.63 (2026-12-30)
-- Lookback High: $758.34
+- Swing Low: $662.52 (2026-12-31)
+- Lookback High: $756.41
 
 ---
 
