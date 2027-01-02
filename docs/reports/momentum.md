@@ -1,6 +1,6 @@
 # Stockbee Momentum Burst Report
 
-Generated at: 2027-01-01 03:56:30
+Generated at: 2027-01-02 03:37:45
 Market gate: `neutral`
 Input mode: `symbols`
 
@@ -168,7 +168,7 @@ Input mode: `symbols`
 - State: `MANUAL_REVIEW`
 - Trigger: `range_expansion` (range_expansion)
 - Price: close 428.6, day gain -2.66%, dollar gain -8.9
-- Volume: 403,692 (2.07x previous day, 0.99x 20d avg)
+- Volume: 404,258 (2.07x previous day, 0.99x 20d avg)
 - Close location: 30.5%
 - Base: 20 days, width 10.75%
 - Entry / stop reference: 428.6 / 424.69 (0.91% risk to stop)
